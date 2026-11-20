@@ -1,0 +1,465 @@
+{
+  "catatan": "Pelengkap eksploratori; analisis konfirmatori ada pada hasil-analisis.json.",
+  "per_sesi": {
+    "main-1": {
+      "waktu": "pagi",
+      "ttfb": {
+        "n": 13,
+        "median_selisih": 1.0,
+        "rerata_selisih": -1.5384615384615385,
+        "sd_selisih": 16.008411250627926,
+        "hl": -0.5,
+        "ci95": [
+          -11.5,
+          8.0
+        ],
+        "ci_simultan": [
+          -15.5,
+          9.5
+        ],
+        "negatif": 6,
+        "relevansi": "dapat diabaikan secara praktis"
+      },
+      "fcp": {
+        "n": 13,
+        "median_selisih": -23.0,
+        "rerata_selisih": -16.692307692307693,
+        "sd_selisih": 27.60248966845991,
+        "hl": -21.5,
+        "ci95": [
+          -33.0,
+          1.0
+        ],
+        "ci_simultan": [
+          -37.0,
+          8.0
+        ],
+        "negatif": 11,
+        "relevansi": "dapat diabaikan secara praktis"
+      },
+      "lcp": {
+        "n": 13,
+        "median_selisih": -17.0,
+        "rerata_selisih": -20.076923076923077,
+        "sd_selisih": 39.75437405381019,
+        "hl": -16.0,
+        "ci95": [
+          -41.5,
+          2.5
+        ],
+        "ci_simultan": [
+          -54.5,
+          10.0
+        ],
+        "negatif": 8,
+        "relevansi": "dapat diabaikan secara praktis"
+      }
+    },
+    "main-3": {
+      "waktu": "malam",
+      "ttfb": {
+        "n": 13,
+        "median_selisih": 1.0,
+        "rerata_selisih": 20.76923076923077,
+        "sd_selisih": 71.22517561245911,
+        "hl": 1.5,
+        "ci95": [
+          -4.5,
+          16.5
+        ],
+        "ci_simultan": [
+          -6.5,
+          122.5
+        ],
+        "negatif": 5,
+        "relevansi": "belum dapat disimpulkan"
+      },
+      "fcp": {
+        "n": 13,
+        "median_selisih": -14.0,
+        "rerata_selisih": -1.3846153846153846,
+        "sd_selisih": 75.97097961451954,
+        "hl": -8.5,
+        "ci95": [
+          -41.5,
+          12.0
+        ],
+        "ci_simultan": [
+          -51.0,
+          68.0
+        ],
+        "negatif": 8,
+        "relevansi": "dapat diabaikan secara praktis"
+      },
+      "lcp": {
+        "n": 13,
+        "median_selisih": -21.0,
+        "rerata_selisih": -23.307692307692307,
+        "sd_selisih": 114.61048862370365,
+        "hl": -20.0,
+        "ci95": [
+          -110.5,
+          6.0
+        ],
+        "ci_simultan": [
+          -115.5,
+          29.0
+        ],
+        "negatif": 10,
+        "relevansi": "belum dapat disimpulkan"
+      }
+    },
+    "main-2": {
+      "waktu": "siang",
+      "ttfb": {
+        "n": 13,
+        "median_selisih": -6.0,
+        "rerata_selisih": -18.23076923076923,
+        "sd_selisih": 31.182671058762338,
+        "hl": -11.0,
+        "ci95": [
+          -40.0,
+          -4.0
+        ],
+        "ci_simultan": [
+          -46.0,
+          0.5
+        ],
+        "negatif": 11,
+        "relevansi": "dapat diabaikan secara praktis"
+      },
+      "fcp": {
+        "n": 13,
+        "median_selisih": -50.0,
+        "rerata_selisih": -53.84615384615385,
+        "sd_selisih": 38.006241052942336,
+        "hl": -53.5,
+        "ci95": [
+          -76.5,
+          -29.0
+        ],
+        "ci_simultan": [
+          -84.0,
+          -22.5
+        ],
+        "negatif": 12,
+        "relevansi": "dapat diabaikan secara praktis"
+      },
+      "lcp": {
+        "n": 13,
+        "median_selisih": -90.0,
+        "rerata_selisih": -85.0,
+        "sd_selisih": 69.59166616772443,
+        "hl": -75.5,
+        "ci95": [
+          -130.0,
+          -44.0
+        ],
+        "ci_simultan": [
+          -136.5,
+          -23.5
+        ],
+        "negatif": 13,
+        "relevansi": "belum dapat disimpulkan"
+      }
+    }
+  },
+  "antarsesi": {
+    "ttfb": {
+      "kruskal_h": 6.0792881395621094,
+      "kruskal_p": 0.04785191840726188,
+      "kruskal_p_bonferroni": 0.14355575522178562,
+      "rerata_per_sesi": {
+        "main-1": -1.5384615384615385,
+        "main-3": 20.76923076923077,
+        "main-2": -18.23076923076923
+      },
+      "ci95_tiga_sesi_sebagai_unit": [
+        -48.27443820487766,
+        48.94110487154433
+      ]
+    },
+    "fcp": {
+      "kruskal_h": 8.11811183144246,
+      "kruskal_p": 0.01726531133252022,
+      "kruskal_p_bonferroni": 0.05179593399756066,
+      "rerata_per_sesi": {
+        "main-1": -16.692307692307693,
+        "main-3": -1.3846153846153846,
+        "main-2": -53.84615384615385
+      },
+      "ci95_tiga_sesi_sebagai_unit": [
+        -90.99197742723635,
+        43.043259478518394
+      ]
+    },
+    "lcp": {
+      "kruskal_h": 6.269869716992916,
+      "kruskal_p": 0.04350258756096667,
+      "kruskal_p_bonferroni": 0.1305077626829,
+      "rerata_per_sesi": {
+        "main-1": -20.076923076923077,
+        "main-3": -23.307692307692307,
+        "main-2": -85.0
+      },
+      "ci95_tiga_sesi_sebagai_unit": [
+        -133.68050868273536,
+        48.090765092991774
+      ]
+    }
+  },
+  "urutan": {
+    "ttfb": {
+      "n_ssr_dahulu": 28,
+      "n_ssg_dahulu": 11,
+      "median_ssr_dahulu": 0.5,
+      "median_ssg_dahulu": -6.0,
+      "rerata_ssr_dahulu": -3.857142857142857,
+      "rerata_ssg_dahulu": 11.0,
+      "mann_whitney_p": 0.17904385041664206,
+      "tau_setara_urutan": 3.571428571428571,
+      "gamma_efek_urutan": -7.428571428571425,
+      "ci95_tau": [
+        -13.588292201588802,
+        20.731149344445946
+      ],
+      "ci_simultan_tau": [
+        -17.66646329789144,
+        24.80932044074858
+      ],
+      "tau_tanpa_far_out": -4.0,
+      "ci_simultan_tau_tanpa_far_out": [
+        -11.311385585525194,
+        3.311385585525194
+      ],
+      "spearman_blok_vs_selisih": 0.23197705105285463
+    },
+    "fcp": {
+      "n_ssr_dahulu": 28,
+      "n_ssg_dahulu": 11,
+      "median_ssr_dahulu": -25.0,
+      "median_ssg_dahulu": -18.0,
+      "rerata_ssr_dahulu": -31.571428571428573,
+      "rerata_ssg_dahulu": -4.636363636363637,
+      "mann_whitney_p": 0.6064387500090354,
+      "tau_setara_urutan": -18.103896103896112,
+      "gamma_efek_urutan": -13.467532467532466,
+      "ci95_tau": [
+        -37.66436872525068,
+        1.4565765174584584
+      ],
+      "ci_simultan_tau": [
+        -42.313101366626896,
+        6.105309158834668
+      ],
+      "tau_tanpa_far_out": -29.435714285714297,
+      "ci_simultan_tau_tanpa_far_out": [
+        -47.08677621214031,
+        -11.784652359288291
+      ],
+      "spearman_blok_vs_selisih": -0.1641628460146696
+    },
+    "lcp": {
+      "n_ssr_dahulu": 28,
+      "n_ssg_dahulu": 11,
+      "median_ssr_dahulu": -25.0,
+      "median_ssg_dahulu": -22.0,
+      "rerata_ssr_dahulu": -47.642857142857146,
+      "rerata_ssg_dahulu": -30.454545454545453,
+      "mann_whitney_p": 0.7195551633873055,
+      "tau_setara_urutan": -39.0487012987013,
+      "gamma_efek_urutan": -8.594155844155845,
+      "ci95_tau": [
+        -69.68289430958514,
+        -8.414508287817469
+      ],
+      "ci_simultan_tau": [
+        -76.9634020840467,
+        -1.1340005133559004
+      ],
+      "tau_tanpa_far_out": -53.9214285714286,
+      "ci_simultan_tau_tanpa_far_out": [
+        -85.69148901524761,
+        -22.151368127609583
+      ],
+      "spearman_blok_vs_selisih": -0.1821324339828802
+    }
+  },
+  "jaringan": {
+    "css_selesai": {
+      "median_ssr": 1273.9819999989122,
+      "median_ssg": 1303.6729999999516,
+      "median_selisih": -25.930000000051223,
+      "rerata_selisih": -27.42269230803821,
+      "per_sesi_median": {
+        "main-1": -25.930000000051223,
+        "main-3": -11.902999997138977,
+        "main-2": -52.19700000062585
+      }
+    },
+    "dokumen_selesai": {
+      "median_ssr": 672.7859999984503,
+      "median_ssg": 674.0820000001695,
+      "median_selisih": 0.33900000154972076,
+      "rerata_selisih": -0.44805128197185695,
+      "per_sesi_median": {
+        "main-1": 4.739999999990687,
+        "main-3": 6.379999998956919,
+        "main-2": -15.859999999403954
+      }
+    },
+    "gambar_byte": {
+      "median_ssr": 23074.0,
+      "median_ssg": 23071.0,
+      "median_selisih": 3.0,
+      "rerata_selisih": 4.6923076923076925,
+      "per_sesi_median": {
+        "main-1": 26.0,
+        "main-3": -22.0,
+        "main-2": -1.0
+      }
+    },
+    "gambar_durasi": {
+      "median_ssr": 1058.4540000036359,
+      "median_ssg": 1081.6909999996424,
+      "median_selisih": -27.916999999899417,
+      "rerata_selisih": -48.73410256372657,
+      "per_sesi_median": {
+        "main-1": -5.334999999962747,
+        "main-3": -26.406999997794628,
+        "main-2": -43.449000000953674
+      }
+    },
+    "gambar_mulai": {
+      "median_ssr": 709.3079999999609,
+      "median_ssg": 708.6579999998212,
+      "median_selisih": 2.877999998629093,
+      "rerata_selisih": 3.102333332802981,
+      "per_sesi_median": {
+        "main-1": 1.9639999999199063,
+        "main-3": 19.78599999845028,
+        "main-2": -20.96899999678135
+      }
+    },
+    "gambar_selesai": {
+      "median_ssr": 1761.495000001043,
+      "median_ssg": 1795.5179999999236,
+      "median_selisih": -22.169999999925494,
+      "rerata_selisih": -45.63176923092359,
+      "per_sesi_median": {
+        "main-1": -17.582999999984168,
+        "main-3": -17.997999999672174,
+        "main-2": -93.8150000013411
+      }
+    },
+    "total_byte": {
+      "median_ssr": 173965.0,
+      "median_ssg": 173956.0,
+      "median_selisih": 2.0,
+      "rerata_selisih": 4.102564102564102,
+      "per_sesi_median": {
+        "main-1": 1.0,
+        "main-3": -1.0,
+        "main-2": 9.0
+      }
+    }
+  },
+  "pencilan": {
+    "ttfb": [
+      {
+        "sesi": "main-2",
+        "blok": 3,
+        "urutan": "SSR>SSG",
+        "ttfb_SSR": 115.0,
+        "ttfb_SSG": 202.0,
+        "fcp_SSR": 1506.0,
+        "fcp_SSG": 1590.0,
+        "lcp_SSR": 1761.0,
+        "lcp_SSG": 1900.0
+      },
+      {
+        "sesi": "main-2",
+        "blok": 8,
+        "urutan": "SSG>SSR",
+        "ttfb_SSR": 103.0,
+        "ttfb_SSG": 172.0,
+        "fcp_SSR": 1501.0,
+        "fcp_SSG": 1600.0,
+        "lcp_SSR": 1746.0,
+        "lcp_SSG": 1880.0
+      },
+      {
+        "sesi": "main-3",
+        "blok": 3,
+        "urutan": "SSG>SSR",
+        "ttfb_SSR": 365.0,
+        "ttfb_SSG": 110.0,
+        "fcp_SSR": 1774.0,
+        "fcp_SSG": 1552.0,
+        "lcp_SSR": 2069.0,
+        "lcp_SSG": 1802.0
+      }
+    ],
+    "fcp": [
+      {
+        "sesi": "main-3",
+        "blok": 3,
+        "urutan": "SSG>SSR",
+        "ttfb_SSR": 365.0,
+        "ttfb_SSG": 110.0,
+        "fcp_SSR": 1774.0,
+        "fcp_SSG": 1552.0,
+        "lcp_SSR": 2069.0,
+        "lcp_SSG": 1802.0
+      }
+    ],
+    "lcp": [
+      {
+        "sesi": "main-3",
+        "blok": 3,
+        "urutan": "SSG>SSR",
+        "ttfb_SSR": 365.0,
+        "ttfb_SSG": 110.0,
+        "fcp_SSR": 1774.0,
+        "fcp_SSG": 1552.0,
+        "lcp_SSR": 2069.0,
+        "lcp_SSG": 1802.0
+      }
+    ]
+  },
+  "cv_tanpa_pencilan": {
+    "ttfb": {
+      "SSR": 10.57497715839443,
+      "SSG": 10.509579329442827
+    },
+    "fcp": {
+      "SSR": 1.3726407045191056,
+      "SSG": 2.2067949403100573
+    },
+    "lcp": {
+      "SSR": 2.6436141997028595,
+      "SSG": 2.9070566632148216
+    }
+  },
+  "selisih_negatif": {
+    "ttfb": {
+      "negatif": 22,
+      "nol": 1,
+      "positif": 16
+    },
+    "fcp": {
+      "negatif": 31,
+      "nol": 0,
+      "positif": 8
+    },
+    "lcp": {
+      "negatif": 31,
+      "nol": 0,
+      "positif": 8
+    }
+  },
+  "benchmark_index": {
+    "min": 1922.0,
+    "maks": 2095.0
+  }
+}

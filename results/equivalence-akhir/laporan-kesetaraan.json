@@ -1,0 +1,71 @@
+{
+  "waktu": "2026-11-06T07:40:35.222Z",
+  "baseUrl": "https://skripsi-ssr-ssrg.vercel.app",
+  "slug": "produk-001",
+  "dom": {
+    "ukuranAsliByte": {
+      "ssr": 18209,
+      "ssg": 18333
+    },
+    "byteSkrip": {
+      "ssr": 13244,
+      "ssg": 13368
+    },
+    "jumlahSkrip": {
+      "ssr": 11,
+      "ssg": 13
+    },
+    "domTampilIdentik": true,
+    "tokenSsr": 328,
+    "tokenSsg": 328,
+    "beda": []
+  },
+  "probe": {
+    "ssr": {
+      "status": 200,
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "xVercelCache": "MISS",
+      "xVercelId": "sin1::sin1::xngj8-1793950838171-1aba17f8ef42",
+      "waktuRender": "2026-11-06T07:40:38.204Z",
+      "instans": "6f8a0c91-6643-4c6f-bdd1-41cd8f4a5814"
+    },
+    "ssg": {
+      "status": 200,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "xVercelCache": "HIT",
+      "xVercelId": "sin1::m2rg4-1793950838245-b3bf4e8727bc",
+      "waktuRender": "2026-11-01T18:17:42.910Z",
+      "instans": "5b4f7838-ef29-4162-947c-7d7b30695e02"
+    }
+  },
+  "jaringan": {
+    "jumlahRequest": {
+      "ssr": 11,
+      "ssg": 11
+    },
+    "totalByte": {
+      "ssr": 173937,
+      "ssg": 173920
+    },
+    "elemenLcp": {
+      "ssr": "main.halaman > article > header.kepala > img.gambar-utama",
+      "ssg": "main.halaman > article > header.kepala > img.gambar-utama",
+      "sama": true
+    },
+    "requestHanyaSsr": [],
+    "requestHanyaSsg": [],
+    "selisihBytePerRequest": {
+      "Document https://skripsi-ssr-ssrg.vercel.app/ssX/produk-001": 15,
+      "Stylesheet https://skripsi-ssr-ssrg.vercel.app/_next/static/immutable/chunks/2wv8pgl-oavg-.css": 81,
+      "Image https://skripsi-ssr-ssrg.vercel.app/img/produk-01.jpg": -32,
+      "Script https://skripsi-ssr-ssrg.vercel.app/_next/static/immutable/chunks/2c_2b2prcozy6.js": 6,
+      "Script https://skripsi-ssr-ssrg.vercel.app/_next/static/immutable/chunks/0meshd4c712hl.js": 0,
+      "Script https://skripsi-ssr-ssrg.vercel.app/_next/static/immutable/chunks/0r21d2eycwo1d.js": 0,
+      "Script https://skripsi-ssr-ssrg.vercel.app/_next/static/immutable/chunks/20xelqi0bxx4-.js": 0,
+      "Script https://skripsi-ssr-ssrg.vercel.app/_next/static/immutable/chunks/turbopack-1cvbnb3nlabgn.js": 27,
+      "Script https://skripsi-ssr-ssrg.vercel.app/_next/static/immutable/chunks/00z4pmesk2f4f.js": 30,
+      "Script https://skripsi-ssr-ssrg.vercel.app/_next/static/immutable/chunks/3-1lrour472y3.js": -107,
+      "Other https://skripsi-ssr-ssrg.vercel.app/favicon.ico": -3
+    }
+  }
+}

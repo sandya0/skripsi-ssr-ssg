@@ -20,7 +20,12 @@ Setiap bagian dirujuk dari Bab 3 laporan.
 | `experiment/check-equivalence.mjs` | Kesetaraan DOM, jaringan, elemen LCP; ekspor screenshot | Verifikasi Kesetaraan Konten |
 | `analysis/analyze.py` | Uji berpasangan, ukuran efek, Bonferroni, interval, sensitivitas, perencanaan jumlah pasangan | Analisis Data |
 | `analysis/compare_screenshots.py` | Perbandingan screenshot per piksel | Verifikasi Kesetaraan Konten |
-| `results/` | Data mentah (laporan JSON terkompresi) dan CSV per sesi | Penyimpanan dan Repositori |
+| `analysis/laporan_bab4.py` | Analisis eksploratori (antarsesi, setara urutan, waktu jaringan) dan gambar Bab 4; ditulis setelah data terkumpul | Bab 4 |
+| `results/pilot-devtools/`, `results/pilot-simulate/` | Data pilot dan perencanaan jumlah pasangan | Perhitungan Jumlah Pasangan |
+| `results/main-1/`, `results/main-2/`, `results/main-3/` | Data utama: laporan JSON terkompresi (`raw/`), `runs.csv`, dan catatan lingkungan (`session-*.json`) per sesi | Penyimpanan dan Repositori |
+| `results/analisis/` | Keluaran analisis konfirmatori (`hasil-analisis.json`), eksploratori (`laporan-bab4.json`), dan gambar Bab 4 | Bab 4 |
+| `results/equivalence/`, `results/equivalence-akhir/` | Pemeriksaan kesetaraan pada deployment (pilot dan akhir pengumpulan data) | Verifikasi Kesetaraan Konten |
+| `results/build/next-build.log` | Keluaran `next build` yang menunjukkan status route | Verifikasi Kondisi Rendering |
 
 ## Prasyarat
 
@@ -81,6 +86,15 @@ node experiment/run-audits.mjs --base-url BASE --mode main --pairs 13 --session 
 python analysis/analyze.py results/main-1/runs.csv results/main-2/runs.csv results/main-3/runs.csv \
        --mode main --expected-lcp "main.halaman > article > header.kepala > img.gambar-utama" \
        --out results/analisis
+
+# 7. Pemeriksaan kesetaraan akhir dengan pasangan blok pertama sesi terakhir (main-2)
+node experiment/check-equivalence.mjs --base-url BASE --out results/equivalence-akhir \
+     --lhr-ssr results/main-2/raw/main-2-b001-SSR.json.gz \
+     --lhr-ssg results/main-2/raw/main-2-b001-SSG.json.gz
+python analysis/compare_screenshots.py results/equivalence-akhir
+
+# 8. Analisis eksploratori dan gambar Bab 4 (membaca results/analisis/hasil-analisis.json)
+python analysis/laporan_bab4.py --out results/analisis
 ```
 
 Parameter bawaan runner: pemanasan 3 request per route per blok, jeda 10 detik antaraudit,
@@ -94,10 +108,34 @@ satu instans fungsi SSR (tanpa cold start), `benchmarkIndex` 2003-2058. Perencan
 presisi untuk kesimpulan "dapat diabaikan" (selisih asumsi 50 ms) butuh 39 pasangan. **n = 39 (13 per sesi).**
 Pada deployment, dokumen SSR dan SSG hanya berbeda 14 byte setelah kompresi; seluruh 11 request identik URL-nya.
 
+## Data utama (2, 3, dan 6 November 2026)
+
+| Sesi | Jendela | Waktu (WIB) | Seed | Pasangan valid |
+|---|---|---|---|---|
+| `main-1` | Pagi | 2 Nov, 09.01-09.16 | 201 | 13/13 |
+| `main-3` | Malam | 3 Nov, 20.21-20.36 | 203 | 13/13 |
+| `main-2` | Siang | 6 Nov, 14.20-14.35 | 202 | 13/13 |
+
+Chrome 156.0.8078.80 dan Lighthouse 13.6.0 tidak berubah selama pengumpulan data. Seluruh audit SSR bernilai
+`MISS` dan seluruh audit SSG bernilai `HIT` dengan stempel waktu build `2026-11-01T18:17:42.910Z`.
+
+**Deployment.** Vercel membangun ulang aplikasi setiap kali komit diunggah. Pilot diukur pada deployment komit
+`d80ece3`, sedangkan unggahan komit `417e5e6` memicu build baru yang diukur pada ketiga sesi utama. Kode aplikasi
+kedua komit identik. Komit-komit setelah `417e5e6` hanya menambah data, skrip analisis, dan dokumentasi; folder
+tersebut dikecualikan dari deployment melalui `.vercelignore`.
+
+**Hasil konfirmatori** (Wilcoxon signed-rank, estimasi Hodges-Lehmann SSR - SSG, interval simultan 98,33%):
+TTFB -2,5 ms [-9,5; 3,0], p_adj = 0,644; FCP -25,5 ms [-43,5; -11,0], p_adj = 0,0003;
+LCP -33,5 ms [-71,5; -14,5], p_adj = 0,0001. Ketiganya dapat diabaikan secara praktis terhadap batas ±100 ms.
+
+**Keluaran build.** `results/build/next-build.log` dibangkitkan ulang secara lokal dari kode yang identik dengan
+`417e5e6`, karena keluaran build deployment tidak disimpan saat itu.
+
 ## Catatan temuan uji coba lokal
 
 - **TTFB pada throttling `devtools`.** Latensi tiruan (`requestLatencyMs` 562,5 ms pada preset
-  mobile) diterapkan Chrome setelah header respons diterima, sehingga `timeToFirstByte` berisi
+  mobile) diterapkan Chrome 156 setelah header respons diterima (perilaku ini dapat berbeda pada
+  versi Chrome lain), sehingga `timeToFirstByte` berisi
   TTFB nyata (jaringan sebenarnya + waktu server), sedangkan FCP dan LCP terkena throttling.
   Nilai TTFB absolut karena itu tidak dibandingkan dengan ambang Core Web Vitals; selisih
   SSR-SSG tetap bermakna.

@@ -1,0 +1,97 @@
+# Keluaran 'next build' untuk kode aplikasi yang sama dengan komit 417e5e6 (deployment penelitian).
+# Dibangkitkan ulang secara lokal pada 2026-11-20 18.05 WIB; kode app/, components/, lib/, data/, next.config.ts, package-lock.json identik dengan 417e5e6.
+# Node v22.23.4
+
+▲ Next.js 16.4.3 (Turbopack)
+✓ Running next.config.ts took 709ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.8s
+  Running TypeScript ...
+  Finished TypeScript in 3.0s ...
+  Collecting page data using 5 workers ...
+  Generating static pages using 5 workers (0/63) ...
+{"event":"render","route":"/ssg/produk-040","waktuRender":"2026-11-20T11:06:17.433Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-041","waktuRender":"2026-11-20T11:06:17.436Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-042","waktuRender":"2026-11-20T11:06:17.438Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-043","waktuRender":"2026-11-20T11:06:17.439Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-045","waktuRender":"2026-11-20T11:06:17.440Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-046","waktuRender":"2026-11-20T11:06:17.451Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-001","waktuRender":"2026-11-20T11:06:17.530Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-002","waktuRender":"2026-11-20T11:06:17.534Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-003","waktuRender":"2026-11-20T11:06:17.544Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-004","waktuRender":"2026-11-20T11:06:17.547Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-005","waktuRender":"2026-11-20T11:06:17.548Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-044","waktuRender":"2026-11-20T11:06:17.564Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-047","waktuRender":"2026-11-20T11:06:17.565Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-019","waktuRender":"2026-11-20T11:06:17.614Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-021","waktuRender":"2026-11-20T11:06:17.619Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-022","waktuRender":"2026-11-20T11:06:17.620Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-020","waktuRender":"2026-11-20T11:06:17.620Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-023","waktuRender":"2026-11-20T11:06:17.625Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-024","waktuRender":"2026-11-20T11:06:17.626Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-025","waktuRender":"2026-11-20T11:06:17.760Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-026","waktuRender":"2026-11-20T11:06:17.761Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+  Generating static pages using 5 workers (15/63) 
+{"event":"render","route":"/ssg/produk-048","waktuRender":"2026-11-20T11:06:17.792Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-049","waktuRender":"2026-11-20T11:06:17.793Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-050","waktuRender":"2026-11-20T11:06:17.794Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-051","waktuRender":"2026-11-20T11:06:17.796Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-052","waktuRender":"2026-11-20T11:06:17.797Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-009","waktuRender":"2026-11-20T11:06:17.810Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-006","waktuRender":"2026-11-20T11:06:17.812Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-053","waktuRender":"2026-11-20T11:06:17.813Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-007","waktuRender":"2026-11-20T11:06:17.813Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-054","waktuRender":"2026-11-20T11:06:17.813Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-055","waktuRender":"2026-11-20T11:06:17.814Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-008","waktuRender":"2026-11-20T11:06:17.815Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-010","waktuRender":"2026-11-20T11:06:17.815Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-012","waktuRender":"2026-11-20T11:06:17.830Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-013","waktuRender":"2026-11-20T11:06:17.830Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-011","waktuRender":"2026-11-20T11:06:17.831Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+  Generating static pages using 5 workers (31/63) 
+{"event":"render","route":"/ssg/produk-056","waktuRender":"2026-11-20T11:06:18.045Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-059","waktuRender":"2026-11-20T11:06:18.045Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-057","waktuRender":"2026-11-20T11:06:18.046Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-060","waktuRender":"2026-11-20T11:06:18.047Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-058","waktuRender":"2026-11-20T11:06:18.049Z","instans":"c43e55bf-9bb5-4c9b-bba1-5eb578edbd57"}
+{"event":"render","route":"/ssg/produk-014","waktuRender":"2026-11-20T11:06:18.052Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-015","waktuRender":"2026-11-20T11:06:18.054Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-017","waktuRender":"2026-11-20T11:06:18.055Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-016","waktuRender":"2026-11-20T11:06:18.061Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-018","waktuRender":"2026-11-20T11:06:18.062Z","instans":"bf67bca7-91c2-4c26-9103-74eccd0931ac"}
+{"event":"render","route":"/ssg/produk-028","waktuRender":"2026-11-20T11:06:18.064Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-027","waktuRender":"2026-11-20T11:06:18.066Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-029","waktuRender":"2026-11-20T11:06:18.067Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-031","waktuRender":"2026-11-20T11:06:18.068Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-030","waktuRender":"2026-11-20T11:06:18.069Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-032","waktuRender":"2026-11-20T11:06:18.079Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-033","waktuRender":"2026-11-20T11:06:18.080Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-034","waktuRender":"2026-11-20T11:06:18.081Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+  Generating static pages using 5 workers (47/63) 
+{"event":"render","route":"/ssg/produk-035","waktuRender":"2026-11-20T11:06:18.232Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-036","waktuRender":"2026-11-20T11:06:18.233Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-037","waktuRender":"2026-11-20T11:06:18.234Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-038","waktuRender":"2026-11-20T11:06:18.235Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+{"event":"render","route":"/ssg/produk-039","waktuRender":"2026-11-20T11:06:18.240Z","instans":"7746eb3a-c643-4887-8c53-8cc3d18c5f4f"}
+✓ Generating static pages using 5 workers (63/63) in 1051ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├   /ssg/[slug]
+│ ├ ● /ssg/produk-001
+│ ├ ● /ssg/produk-002
+│ ├ ● /ssg/produk-003
+│ └ ● [+57 more paths]
+└ ƒ /ssr/[slug]
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+
+# Catatan: setelah tabel route di atas, CLI Next.js menampilkan peringatan kerentanan keamanan
+# untuk versi 16.4.3 dan keluar dengan kode 1. Peringatan itu muncul setelah kompilasi dan
+# prerender selesai, sehingga tidak mengubah status route di atas; teksnya tidak disimpan di sini.

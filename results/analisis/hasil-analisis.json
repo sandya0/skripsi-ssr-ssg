@@ -1,0 +1,332 @@
+{
+  "delta_ms": 100.0,
+  "alpha_keluarga": 0.05,
+  "alpha_per_metrik": 0.016666666666666666,
+  "jumlah_pasangan": 39,
+  "deskriptif": {
+    "ttfb": {
+      "SSR": {
+        "n": 39,
+        "median": 108.0,
+        "q1": 104.0,
+        "q3": 120.0,
+        "iqr": 16.0,
+        "rerata": 117.56410256410257,
+        "sd": 42.2254568214327,
+        "cv_persen": 35.91696436283261
+      },
+      "SSG": {
+        "n": 39,
+        "median": 111.0,
+        "q1": 106.0,
+        "q3": 120.0,
+        "iqr": 14.0,
+        "rerata": 117.23076923076923,
+        "sd": 20.332061197788267,
+        "cv_persen": 17.343621756643536
+      }
+    },
+    "fcp": {
+      "SSR": {
+        "n": 39,
+        "median": 1508.0,
+        "q1": 1500.5,
+        "q3": 1521.5,
+        "iqr": 21.0,
+        "rerata": 1518.2564102564102,
+        "sd": 46.750580040712336,
+        "cv_persen": 3.0792282334455536
+      },
+      "SSG": {
+        "n": 39,
+        "median": 1539.0,
+        "q1": 1522.0,
+        "q3": 1561.5,
+        "iqr": 39.5,
+        "rerata": 1542.2307692307693,
+        "sd": 33.615833940242744,
+        "cv_persen": 2.179688968143826
+      }
+    },
+    "lcp": {
+      "SSR": {
+        "n": 39,
+        "median": 1776.0,
+        "q1": 1765.0,
+        "q3": 1798.5,
+        "iqr": 33.5,
+        "rerata": 1784.820512820513,
+        "sd": 65.80828287128404,
+        "cv_persen": 3.687109286260311
+      },
+      "SSG": {
+        "n": 39,
+        "median": 1811.0,
+        "q1": 1797.0,
+        "q3": 1832.0,
+        "iqr": 35.0,
+        "rerata": 1827.6153846153845,
+        "sd": 52.61409426170669,
+        "cv_persen": 2.8788384418628183
+      }
+    }
+  },
+  "uji": {
+    "ttfb": {
+      "n_pasangan": 39,
+      "shapiro_p": 9.487334818898247e-10,
+      "skewness": 3.8445278735882753,
+      "uji": "wilcoxon",
+      "selisih_deskriptif": {
+        "n": 39,
+        "median": -3.0,
+        "q1": -8.5,
+        "q3": 5.0,
+        "iqr": 13.5,
+        "rerata": 0.3333333333333333,
+        "sd": 47.45487237661378,
+        "cv_persen": 14236.461712984135
+      },
+      "p": 0.21459169955660806,
+      "p_bonferroni": 0.6437750986698242,
+      "signifikan": false,
+      "estimasi_selisih_ms": -2.5,
+      "ukuran_efek": {
+        "rank_biserial": -0.23076923076923078
+      },
+      "ci95": [
+        -7.5,
+        2.0
+      ],
+      "ci_simultan_98.33": [
+        -9.5,
+        3.0
+      ],
+      "relevansi_praktis": "dapat diabaikan secara praktis",
+      "selisih_relatif_persen": -2.2522522522522523
+    },
+    "fcp": {
+      "n_pasangan": 39,
+      "shapiro_p": 1.544157183225559e-05,
+      "skewness": 2.057762143096851,
+      "uji": "wilcoxon",
+      "selisih_deskriptif": {
+        "n": 39,
+        "median": -25.0,
+        "q1": -49.5,
+        "q3": -2.5,
+        "iqr": 47.0,
+        "rerata": -23.974358974358974,
+        "sd": 54.93033251764753,
+        "cv_persen": NaN
+      },
+      "p": 0.00010459158875164576,
+      "p_bonferroni": 0.0003137747662549373,
+      "signifikan": true,
+      "estimasi_selisih_ms": -25.5,
+      "ukuran_efek": {
+        "rank_biserial": -0.6794871794871795
+      },
+      "ci95": [
+        -40.5,
+        -14.0
+      ],
+      "ci_simultan_98.33": [
+        -43.5,
+        -11.0
+      ],
+      "relevansi_praktis": "dapat diabaikan secara praktis",
+      "selisih_relatif_persen": -1.6569200779727096
+    },
+    "lcp": {
+      "n_pasangan": 39,
+      "shapiro_p": 9.975490170524858e-05,
+      "skewness": 0.45445992965362875,
+      "uji": "wilcoxon",
+      "selisih_deskriptif": {
+        "n": 39,
+        "median": -23.0,
+        "q1": -82.5,
+        "q3": -10.5,
+        "iqr": 72.0,
+        "rerata": -42.794871794871796,
+        "sd": 84.21625655267687,
+        "cv_persen": NaN
+      },
+      "p": 3.7841971789021045e-05,
+      "p_bonferroni": 0.00011352591536706313,
+      "signifikan": true,
+      "estimasi_selisih_ms": -33.5,
+      "ukuran_efek": {
+        "rank_biserial": -0.7153846153846154
+      },
+      "ci95": [
+        -64.5,
+        -17.0
+      ],
+      "ci_simultan_98.33": [
+        -71.5,
+        -14.5
+      ],
+      "relevansi_praktis": "dapat diabaikan secara praktis",
+      "selisih_relatif_persen": -1.849806736609608
+    }
+  },
+  "sensitivitas": {
+    "tanpa_far_out": {
+      "ttfb": {
+        "dikeluarkan": 3,
+        "n_pasangan": 36,
+        "shapiro_p": 0.059778150597003823,
+        "skewness": -0.3335020988202532,
+        "uji": "t",
+        "selisih_deskriptif": {
+          "n": 36,
+          "median": -2.5,
+          "q1": -7.0,
+          "q3": 5.0,
+          "iqr": 12.0,
+          "rerata": -2.388888888888889,
+          "sd": 15.136102117176247,
+          "cv_persen": NaN
+        },
+        "p": 0.35015002768589865,
+        "p_bonferroni": 1.0,
+        "signifikan": false,
+        "estimasi_selisih_ms": -2.388888888888889,
+        "ukuran_efek": {
+          "d_z": -0.15782721802451435
+        },
+        "ci95": [
+          -7.5102090407032716,
+          2.7324312629254943
+        ],
+        "ci_simultan_98.33": [
+          -8.732282643929612,
+          3.9545048661518334
+        ],
+        "relevansi_praktis": "dapat diabaikan secara praktis"
+      },
+      "fcp": {
+        "dikeluarkan": 1,
+        "n_pasangan": 38,
+        "shapiro_p": 0.29657715288751574,
+        "skewness": -0.5412801861978002,
+        "uji": "t",
+        "selisih_deskriptif": {
+          "n": 38,
+          "median": -25.0,
+          "q1": -49.75,
+          "q3": -5.0,
+          "iqr": 44.75,
+          "rerata": -30.44736842105263,
+          "sd": 37.69127604877449,
+          "cv_persen": NaN
+        },
+        "p": 1.5020356675510872e-05,
+        "p_bonferroni": 4.5061070026532615e-05,
+        "signifikan": true,
+        "estimasi_selisih_ms": -30.44736842105263,
+        "ukuran_efek": {
+          "d_z": -0.807809435309437
+        },
+        "ci95": [
+          -42.83618257519516,
+          -18.0585542669101
+        ],
+        "ci_simultan_98.33": [
+          -45.78050226834159,
+          -15.114234573763664
+        ],
+        "relevansi_praktis": "dapat diabaikan secara praktis"
+      },
+      "lcp": {
+        "dikeluarkan": 1,
+        "n_pasangan": 38,
+        "shapiro_p": 9.145580353838142e-05,
+        "skewness": -1.3377477377418432,
+        "uji": "wilcoxon",
+        "selisih_deskriptif": {
+          "n": 38,
+          "median": -23.5,
+          "q1": -86.25,
+          "q3": -11.25,
+          "iqr": 75.0,
+          "rerata": -50.94736842105263,
+          "sd": 67.98487406030648,
+          "cv_persen": NaN
+        },
+        "p": 2.5403714971616864e-06,
+        "p_bonferroni": 7.621114491485059e-06,
+        "signifikan": true,
+        "estimasi_selisih_ms": -37.0,
+        "ukuran_efek": {
+          "rank_biserial": -0.805668016194332
+        },
+        "ci95": [
+          -66.5,
+          -19.0
+        ],
+        "ci_simultan_98.33": [
+          -73.5,
+          -17.0
+        ],
+        "relevansi_praktis": "dapat diabaikan secara praktis"
+      }
+    },
+    "menurut_urutan": {
+      "SSG>SSR": {
+        "ttfb": {
+          "n": 11,
+          "rerata_selisih": 11.0,
+          "median_selisih": -6.0
+        },
+        "fcp": {
+          "n": 11,
+          "rerata_selisih": -4.636363636363637,
+          "median_selisih": -18.0
+        },
+        "lcp": {
+          "n": 11,
+          "rerata_selisih": -30.454545454545453,
+          "median_selisih": -22.0
+        }
+      },
+      "SSR>SSG": {
+        "ttfb": {
+          "n": 28,
+          "rerata_selisih": -3.857142857142857,
+          "median_selisih": 0.5
+        },
+        "fcp": {
+          "n": 28,
+          "rerata_selisih": -31.571428571428573,
+          "median_selisih": -25.0
+        },
+        "lcp": {
+          "n": 28,
+          "rerata_selisih": -47.642857142857146,
+          "median_selisih": -25.0
+        }
+      }
+    }
+  },
+  "diagnostik_uraian_lcp": {
+    "ttfb": 0.3333333333333333,
+    "lcpLoadDelay": 4.076923076923077,
+    "lcpLoadDuration": -50.1025641025641,
+    "lcpRenderDelay": 2.8461538461538463,
+    "lcp": -42.794871794871796
+  },
+  "benchmark_index": {
+    "n": 78,
+    "median": 2031.75,
+    "q1": 2020.625,
+    "q3": 2038.375,
+    "iqr": 17.75,
+    "rerata": 2027.6666666666667,
+    "sd": 28.258967852157376,
+    "cv_persen": 1.393669300616014
+  },
+  "jumlah_pasangan_dianalisis": 39
+}
