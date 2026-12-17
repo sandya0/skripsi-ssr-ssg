@@ -1,0 +1,65 @@
+{
+  "dibuat": "2026-12-17T07:43:42.126Z",
+  "sesi": [
+    {
+      "nama": "variasi-sedang-cepat",
+      "varian": "sedang",
+      "profil": "cepat",
+      "seed": 814
+    },
+    {
+      "nama": "variasi-api-dekat-bawaan",
+      "varian": "api-dekat",
+      "profil": "bawaan",
+      "seed": 802
+    },
+    {
+      "nama": "variasi-dasar-bawaan",
+      "varian": "dasar",
+      "profil": "bawaan",
+      "seed": 801
+    },
+    {
+      "nama": "variasi-berat-cepat",
+      "varian": "berat",
+      "profil": "cepat",
+      "seed": 815
+    },
+    {
+      "nama": "variasi-sedang-bawaan",
+      "varian": "sedang",
+      "profil": "bawaan",
+      "seed": 804
+    },
+    {
+      "nama": "variasi-dasar-cepat",
+      "varian": "dasar",
+      "profil": "cepat",
+      "seed": 811
+    },
+    {
+      "nama": "variasi-api-dekat-cepat",
+      "varian": "api-dekat",
+      "profil": "cepat",
+      "seed": 812
+    },
+    {
+      "nama": "variasi-berat-bawaan",
+      "varian": "berat",
+      "profil": "bawaan",
+      "seed": 805
+    },
+    {
+      "nama": "variasi-api-jauh-cepat",
+      "varian": "api-jauh",
+      "profil": "cepat",
+      "seed": 813
+    },
+    {
+      "nama": "variasi-api-jauh-bawaan",
+      "varian": "api-jauh",
+      "profil": "bawaan",
+      "seed": 803
+    }
+  ]
+}

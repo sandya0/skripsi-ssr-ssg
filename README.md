@@ -15,7 +15,7 @@ Setiap bagian dirujuk dari Bab 3 laporan.
 | `lib/data.ts` | Membaca dan mem-parse snapshot pada setiap pemanggilan (tanpa cache) | Estimand Penelitian |
 | `data/snapshot.json` | 60 produk, dibangkitkan deterministik (`scripts/generate-data.mjs`) | Lingkungan Pengujian |
 | `public/img/` | 12 gambar produk 1200x675 (`scripts/generate-images.py`) | Lingkungan Pengujian |
-| `next.config.ts`, `vercel.json` | Cache Components nonaktif; region fungsi `sin1` (Singapura) | Konfigurasi; Lingkungan Pengujian |
+| `next.config.ts`, `vercel.json` | Cache Components nonaktif; region fungsi `sin1` (Singapura), kecuali API jauh di `iad1` | Konfigurasi; Lingkungan Pengujian |
 | `experiment/run-audits.mjs` | Audit Lighthouse berpasangan, urutan acak ber-seed, pemanasan, probe, eksklusi | Prosedur Pengumpulan Data |
 | `experiment/check-equivalence.mjs` | Kesetaraan DOM, jaringan, elemen LCP; ekspor screenshot | Verifikasi Kesetaraan Konten |
 | `analysis/analyze.py` | Uji berpasangan, ukuran efek, Bonferroni, interval, sensitivitas, perencanaan jumlah pasangan | Analisis Data |
@@ -32,6 +32,9 @@ Setiap bagian dirujuk dari Bab 3 laporan.
 | `experiment/cold-start.mjs`, `analysis/analisis_coldstart.py`, `results/cold-start/` | Uji cold start setelah jeda 1-30 menit (seed 501) | Rancangan Uji Cold Start; Hasil Uji Cold Start |
 | `experiment/jalankan-jaringan.sh`, `analysis/analisis_jaringan.py`, `results/jaringan-*/` | Audit berpasangan pada tiga profil jaringan (seed 601-603) | Rancangan Variasi Kondisi Jaringan |
 | `experiment/cek-*.mjs`, `results/cek-*/` | Pemeriksaan waktu tiba dokumen dan respons 103 Early Hints (seed 701-706) | Pemeriksaan Waktu Tiba Dokumen |
+| `app/ssr-v/`, `app/ssg-v/`, `components/HalamanVarian.tsx`, `lib/varian.ts` | Lima varian halaman: `dasar` (markup sama dengan `/ssr` dan `/ssg`), `api-dekat`, `api-jauh`, `sedang` (594 elemen), `berat` (1.716 elemen); route `/ssr` dan `/ssg` tidak diubah | Rancangan Variasi Sumber Data dan Kompleksitas Halaman |
+| `app/api/produk/`, `app/api/jauh/produk/`, `lib/api-produk.ts` | API data produk di `sin1` dan `iad1` (region per fungsi pada `vercel.json`) | Rancangan Variasi Sumber Data dan Kompleksitas Halaman |
+| `experiment/jalankan-variasi.mjs`, `experiment/cek-waktu-server.mjs`, `analysis/analisis_variasi.py`, `results/variasi-*/`, `results/waktu-server-variasi/` | Sepuluh sesi audit berpasangan (lima varian x dua profil, seed 800-815) dan waktu sampai respons 200 per varian (seed 821-822) | Hasil Variasi Sumber Data dan Kompleksitas Halaman |
 
 ## Prasyarat
 
@@ -163,7 +166,9 @@ LCP -33,5 ms [-71,5; -14,5], p_adj = 0,0001. Ketiganya dapat diabaikan secara pr
 
 ## Revisi pascasidang (15-17 Desember 2026)
 
-Semua pengujian di bawah memakai URL deployment yang sama. Skrip `experiment/` mengirim request ke
+Semua pengujian di bawah memakai URL yang sama. Pengujian 15-16 Desember memakai deployment dari
+komit `17786b9`; variasi sumber data dan kompleksitas halaman (17 Desember) memakai deployment dari
+komit `5c88687`, yang menambah route varian dan API tanpa mengubah route `/ssr` dan `/ssg`. Skrip `experiment/` mengirim request ke
 situs live; skrip `analysis/` hanya membaca berkas di `results/` sehingga dapat dijalankan tanpa
 internet.
 
@@ -182,6 +187,10 @@ node experiment/cek-lighthouse-provided.mjs --n 15 --seed 704 --chrome-path <chr
 node experiment/cek-early-hints.mjs --n 20 --seed 705 --chrome-path <chrome.exe>
 node experiment/cek-cdp-timing.mjs --n 10 --seed 706 --chrome-path <chrome.exe>
 node experiment/cek-103.mjs            # menampilkan isi respons sela 103 melalui HTTP/1.1 dan HTTP/2
+# Variasi sumber data dan kompleksitas: waktu sampai respons 200, sepuluh sesi Lighthouse, lalu
+# waktu sampai respons 200 lagi (sekitar 3 jam; urutan sesi di results/variasi-urutan-sesi.json)
+CHROME_PATH=<chrome.exe Chrome for Testing 156> node experiment/jalankan-variasi.mjs \
+     --base-url https://skripsi-ssr-ssrg.vercel.app
 
 # Analisis (dapat diulang tanpa internet; hasilnya identik dengan berkas di results/)
 pip install -r requirements.txt
@@ -193,6 +202,7 @@ python analysis/analisis_beban.py results/load-test/utama-2026-12-15T11-19-22
 python analysis/analisis_coldstart.py results/cold-start/coldstart-2026-12-15T11-30-58 \
        results/cold-start/coldstart-2026-12-16T04-54-04
 python analysis/analisis_jaringan.py results/jaringan-cepat results/jaringan-bawaan results/jaringan-lambat
+python analysis/analisis_variasi.py
 ```
 
 Hasil gabungan 15 probe cold start disimpan pada

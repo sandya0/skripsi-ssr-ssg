@@ -1,0 +1,181 @@
+
+$ node experiment/cek-waktu-server.mjs --base-url https://skripsi-ssr-ssrg.vercel.app --seed 821 --label awal
+dasar: median sampai 200 SSR 67.6 ms, SSG 40.2 ms
+api-dekat: median sampai 200 SSR 99.2 ms, SSG 38.8 ms
+api-jauh: median sampai 200 SSR 314 ms, SSG 40.9 ms
+sedang: median sampai 200 SSR 71.7 ms, SSG 40.8 ms
+berat: median sampai 200 SSR 81.8 ms, SSG 40.4 ms
+Data: results\waktu-server-variasi\awal-2026-12-17T07-43-42-341Z.json
+
+$ node experiment/run-audits.mjs --base-url https://skripsi-ssr-ssrg.vercel.app --mode variasi --pairs 13 --session variasi-sedang-cepat --seed 814 --order seimbang --profil cepat --varian sedang --chrome-path C:/Users/sandya/Documents/Skripsi/chrome-for-testing-156/chrome-win64/chrome.exe
+[blok 1] SSR>SSG valid :: SSR TTFB=130 FCP=1107 LCP=1322 | SSG TTFB=248 FCP=1027 LCP=1032
+[blok 2] SSG>SSR valid :: SSR TTFB=215 FCP=1016 LCP=1216 | SSG TTFB=229 FCP=911 LCP=916
+[blok 3] SSR>SSG valid :: SSR TTFB=147 FCP=909 LCP=1109 | SSG TTFB=274 FCP=1024 LCP=1029
+[blok 4] SSG>SSR valid :: SSR TTFB=252 FCP=1211 LCP=1211 | SSG TTFB=171 FCP=961 LCP=966
+[blok 5] SSR>SSG valid :: SSR TTFB=251 FCP=987 LCP=1193 | SSG TTFB=199 FCP=918 LCP=1133
+[blok 6] SSG>SSR valid :: SSR TTFB=214 FCP=952 LCP=1157 | SSG TTFB=141 FCP=895 LCP=900
+[blok 7] SSR>SSG valid :: SSR TTFB=218 FCP=961 LCP=971 | SSG TTFB=129 FCP=864 LCP=869
+[blok 8] SSG>SSR valid :: SSR TTFB=244 FCP=977 LCP=987 | SSG TTFB=317 FCP=1082 LCP=1087
+[blok 9] SSR>SSG valid :: SSR TTFB=296 FCP=1011 LCP=1211 | SSG TTFB=233 FCP=1067 LCP=1067
+[blok 10] SSG>SSR valid :: SSR TTFB=256 FCP=989 LCP=1194 | SSG TTFB=215 FCP=965 LCP=970
+[blok 11] SSG>SSR valid :: SSR TTFB=221 FCP=961 LCP=1156 | SSG TTFB=203 FCP=1020 LCP=1025
+[blok 12] SSR>SSG valid :: SSR TTFB=212 FCP=917 LCP=1122 | SSG TTFB=142 FCP=881 LCP=886
+[blok 13] SSG>SSR valid :: SSR TTFB=159 FCP=1058 LCP=1063 | SSG TTFB=208 FCP=947 LCP=952
+Selesai: 13 pasangan valid, 0 keluar, 13 blok. Data: results\variasi-sedang-cepat\runs.csv
+
+$ node experiment/run-audits.mjs --base-url https://skripsi-ssr-ssrg.vercel.app --mode variasi --pairs 13 --session variasi-api-dekat-bawaan --seed 802 --order seimbang --profil bawaan --varian api-dekat --chrome-path C:/Users/sandya/Documents/Skripsi/chrome-for-testing-156/chrome-win64/chrome.exe
+[blok 1] SSR>SSG valid :: SSR TTFB=247 FCP=1778 LCP=1953 | SSG TTFB=253 FCP=1806 LCP=1906
+[blok 2] SSG>SSR valid :: SSR TTFB=350 FCP=1935 LCP=2095 | SSG TTFB=381 FCP=1952 LCP=2127
+[blok 3] SSR>SSG valid :: SSR TTFB=293 FCP=1840 LCP=2020 | SSG TTFB=334 FCP=1923 LCP=2098
+[blok 4] SSG>SSR valid :: SSR TTFB=333 FCP=1858 LCP=1873 | SSG TTFB=206 FCP=1759 LCP=1854
+[blok 5] SSG>SSR valid :: SSR TTFB=310 FCP=1861 LCP=1956 | SSG TTFB=241 FCP=1780 LCP=2005
+[blok 6] SSR>SSG valid :: SSR TTFB=332 FCP=1869 LCP=2084 | SSG TTFB=130 FCP=1785 LCP=2015
+[blok 7] SSG>SSR valid :: SSR TTFB=163 FCP=1721 LCP=1896 | SSG TTFB=330 FCP=1913 LCP=2113
+[blok 8] SSR>SSG valid :: SSR TTFB=197 FCP=1754 LCP=1929 | SSG TTFB=207 FCP=1780 LCP=1990
+[blok 9] SSG>SSR valid :: SSR TTFB=243 FCP=1787 LCP=2012 | SSG TTFB=127 FCP=1698 LCP=1933
+[blok 10] SSR>SSG valid :: SSR TTFB=124 FCP=1653 LCP=1753 | SSG TTFB=124 FCP=1682 LCP=1782
+[blok 11] SSR>SSG valid :: SSR TTFB=263 FCP=1795 LCP=1915 | SSG TTFB=200 FCP=1772 LCP=1952
+[blok 12] SSG>SSR valid :: SSR TTFB=204 FCP=1747 LCP=1922 | SSG TTFB=278 FCP=1848 LCP=2078
+[blok 13] SSR>SSG valid :: SSR TTFB=280 FCP=1824 LCP=2054 | SSG TTFB=220 FCP=1771 LCP=1986
+Selesai: 13 pasangan valid, 0 keluar, 13 blok. Data: results\variasi-api-dekat-bawaan\runs.csv
+
+$ node experiment/run-audits.mjs --base-url https://skripsi-ssr-ssrg.vercel.app --mode variasi --pairs 13 --session variasi-dasar-bawaan --seed 801 --order seimbang --profil bawaan --varian dasar --chrome-path C:/Users/sandya/Documents/Skripsi/chrome-for-testing-156/chrome-win64/chrome.exe
+[blok 1] SSG>SSR valid :: SSR TTFB=307 FCP=1859 LCP=2069 | SSG TTFB=253 FCP=1851 LCP=1941
+[blok 2] SSR>SSG valid :: SSR TTFB=318 FCP=1832 LCP=2061 | SSG TTFB=220 FCP=1795 LCP=2025
+[blok 3] SSG>SSR valid :: SSR TTFB=176 FCP=1710 LCP=1940 | SSG TTFB=295 FCP=1858 LCP=2083
+[blok 4] SSR>SSG valid :: SSR TTFB=248 FCP=1805 LCP=1905 | SSG TTFB=272 FCP=1846 LCP=2086
+[blok 5] SSR>SSG valid :: SSR TTFB=237 FCP=1751 LCP=1926 | SSG TTFB=167 FCP=1751 LCP=1850
+[blok 6] SSG>SSR valid :: SSR TTFB=283 FCP=1841 LCP=2076 | SSG TTFB=206 FCP=1796 LCP=1971
+[blok 7] SSR>SSG valid :: SSR TTFB=286 FCP=1931 LCP=2111 | SSG TTFB=296 FCP=1835 LCP=2050
+[blok 8] SSG>SSR valid :: SSR TTFB=255 FCP=1763 LCP=1948 | SSG TTFB=197 FCP=1740 LCP=1980
+[blok 9] SSR>SSG valid :: SSR TTFB=171 FCP=1697 LCP=1932 | SSG TTFB=223 FCP=1842 LCP=1862
+[blok 10] SSG>SSR valid :: SSR TTFB=205 FCP=1760 LCP=1855 | SSG TTFB=240 FCP=1833 LCP=2063
+[blok 11] SSR>SSG valid :: SSR TTFB=475 FCP=2117 LCP=2332 | SSG TTFB=180 FCP=1738 LCP=1983
+[blok 12] SSG>SSR valid :: SSR TTFB=236 FCP=1770 LCP=2010 | SSG TTFB=208 FCP=1762 LCP=1972
+[blok 13] SSR>SSG valid :: SSR TTFB=242 FCP=1783 LCP=2038 | SSG TTFB=223 FCP=1802 LCP=1982
+Selesai: 13 pasangan valid, 0 keluar, 13 blok. Data: results\variasi-dasar-bawaan\runs.csv
+
+$ node experiment/run-audits.mjs --base-url https://skripsi-ssr-ssrg.vercel.app --mode variasi --pairs 13 --session variasi-berat-cepat --seed 815 --order seimbang --profil cepat --varian berat --chrome-path C:/Users/sandya/Documents/Skripsi/chrome-for-testing-156/chrome-win64/chrome.exe
+[blok 1] SSR>SSG valid :: SSR TTFB=202 FCP=1020 LCP=1025 | SSG TTFB=296 FCP=1143 LCP=1148
+[blok 2] SSG>SSR valid :: SSR TTFB=269 FCP=1088 LCP=1293 | SSG TTFB=276 FCP=1063 LCP=1068
+[blok 3] SSR>SSG valid :: SSR TTFB=202 FCP=1015 LCP=1020 | SSG TTFB=206 FCP=1006 LCP=1011
+[blok 4] SSG>SSR valid :: SSR TTFB=225 FCP=1041 LCP=1246 | SSG TTFB=346 FCP=1230 LCP=1240
+[blok 5] SSR>SSG valid :: SSR TTFB=191 FCP=1092 LCP=1092 | SSG TTFB=297 FCP=1115 LCP=1120
+[blok 6] SSG>SSR valid :: SSR TTFB=132 FCP=922 LCP=1127 | SSG TTFB=169 FCP=969 LCP=1169
+[blok 7] SSR>SSG valid :: SSR TTFB=125 FCP=2545 LCP=2545 | SSG TTFB=257 FCP=1070 LCP=1075
+[blok 8] SSG>SSR valid :: SSR TTFB=172 FCP=987 LCP=992 | SSG TTFB=249 FCP=1064 LCP=1274
+[blok 9] SSR>SSG valid :: SSR TTFB=353 FCP=1223 LCP=1228 | SSG TTFB=247 FCP=1036 LCP=1041
+[blok 10] SSG>SSR valid :: SSR TTFB=327 FCP=1152 LCP=1347 | SSG TTFB=122 FCP=1032 LCP=1037
+[blok 11] SSR>SSG valid :: SSR TTFB=125 FCP=939 LCP=944 | SSG TTFB=246 FCP=1065 LCP=1070
+[blok 12] SSG>SSR valid :: SSR TTFB=206 FCP=1019 LCP=1219 | SSG TTFB=285 FCP=1115 LCP=1120
+[blok 13] SSG>SSR valid :: SSR TTFB=286 FCP=1021 LCP=1221 | SSG TTFB=293 FCP=1102 LCP=1107
+Selesai: 13 pasangan valid, 0 keluar, 13 blok. Data: results\variasi-berat-cepat\runs.csv
+
+$ node experiment/run-audits.mjs --base-url https://skripsi-ssr-ssrg.vercel.app --mode variasi --pairs 13 --session variasi-sedang-bawaan --seed 804 --order seimbang --profil bawaan --varian sedang --chrome-path C:/Users/sandya/Documents/Skripsi/chrome-for-testing-156/chrome-win64/chrome.exe
+[blok 1] SSG>SSR valid :: SSR TTFB=198 FCP=1781 LCP=1966 | SSG TTFB=180 FCP=1802 LCP=1987
+[blok 2] SSR>SSG valid :: SSR TTFB=247 FCP=1895 LCP=1921 | SSG TTFB=261 FCP=1884 LCP=1908
+[blok 3] SSG>SSR valid :: SSR TTFB=256 FCP=1875 LCP=1910 | SSG TTFB=214 FCP=1838 LCP=1858
+[blok 4] SSR>SSG valid :: SSR TTFB=215 FCP=1825 LCP=1845 | SSG TTFB=281 FCP=1899 LCP=2109
+[blok 5] SSR>SSG valid :: SSR TTFB=127 FCP=1721 LCP=1746 | SSG TTFB=314 FCP=1936 LCP=2116
+[blok 6] SSG>SSR valid :: SSR TTFB=235 FCP=1831 LCP=2016 | SSG TTFB=285 FCP=1914 LCP=2014
+[blok 7] SSG>SSR valid :: SSR TTFB=284 FCP=1870 LCP=1970 | SSG TTFB=623 FCP=2238 LCP=2263
+[blok 8] SSR>SSG valid :: SSR TTFB=393 FCP=2026 LCP=2051 | SSG TTFB=207 FCP=1841 LCP=1876
+[blok 9] SSG>SSR valid :: SSR TTFB=261 FCP=1851 LCP=2071 | SSG TTFB=331 FCP=1985 LCP=2220
+[blok 10] SSR>SSG valid :: SSR TTFB=220 FCP=1844 LCP=1864 | SSG TTFB=323 FCP=1958 LCP=2133
+[blok 11] SSR>SSG valid :: SSR TTFB=257 FCP=1877 LCP=1972 | SSG TTFB=190 FCP=1813 LCP=1923
+[blok 12] SSG>SSR valid :: SSR TTFB=219 FCP=1958 LCP=1983 | SSG TTFB=175 FCP=1774 LCP=1949
+[blok 13] SSR>SSG valid :: SSR TTFB=251 FCP=1857 LCP=1882 | SSG TTFB=200 FCP=1811 LCP=1906
+Selesai: 13 pasangan valid, 0 keluar, 13 blok. Data: results\variasi-sedang-bawaan\runs.csv
+
+$ node experiment/run-audits.mjs --base-url https://skripsi-ssr-ssrg.vercel.app --mode variasi --pairs 13 --session variasi-dasar-cepat --seed 811 --order seimbang --profil cepat --varian dasar --chrome-path C:/Users/sandya/Documents/Skripsi/chrome-for-testing-156/chrome-win64/chrome.exe
+[blok 1] SSR>SSG valid :: SSR TTFB=216 FCP=898 LCP=1103 | SSG TTFB=274 FCP=957 LCP=962
+[blok 2] SSG>SSR valid :: SSR TTFB=193 FCP=883 LCP=888 | SSG TTFB=140 FCP=839 LCP=849
+[blok 3] SSG>SSR valid :: SSR TTFB=216 FCP=905 LCP=915 | SSG TTFB=204 FCP=905 LCP=910
+[blok 4] SSR>SSG valid :: SSR TTFB=251 FCP=945 LCP=1155 | SSG TTFB=278 FCP=977 LCP=982
+[blok 5] SSR>SSG valid :: SSR TTFB=229 FCP=973 LCP=973 | SSG TTFB=183 FCP=874 LCP=879
+[blok 6] SSG>SSR valid :: SSR TTFB=249 FCP=1147 LCP=1147 | SSG TTFB=198 FCP=910 LCP=915
+[blok 7] SSG>SSR valid :: SSR TTFB=195 FCP=874 LCP=879 | SSG TTFB=270 FCP=1002 LCP=1007
+[blok 8] SSR>SSG valid :: SSR TTFB=243 FCP=971 LCP=976 | SSG TTFB=298 FCP=996 LCP=1006
+[blok 9] SSR>SSG valid :: SSR TTFB=119 FCP=801 LCP=806 | SSG TTFB=332 FCP=1015 LCP=1020
+[blok 10] SSG>SSR valid :: SSR TTFB=221 FCP=907 LCP=1107 | SSG TTFB=362 FCP=1076 LCP=1081
+[blok 11] SSR>SSG valid :: SSR TTFB=199 FCP=1017 LCP=1222 | SSG TTFB=271 FCP=942 LCP=1142
+[blok 12] SSG>SSR valid :: SSR TTFB=283 FCP=984 LCP=989 | SSG TTFB=247 FCP=981 LCP=986
+[blok 13] SSR>SSG valid :: SSR TTFB=238 FCP=904 LCP=1104 | SSG TTFB=196 FCP=1110 LCP=1110
+Selesai: 13 pasangan valid, 0 keluar, 13 blok. Data: results\variasi-dasar-cepat\runs.csv
+
+$ node experiment/run-audits.mjs --base-url https://skripsi-ssr-ssrg.vercel.app --mode variasi --pairs 13 --session variasi-api-dekat-cepat --seed 812 --order seimbang --profil cepat --varian api-dekat --chrome-path C:/Users/sandya/Documents/Skripsi/chrome-for-testing-156/chrome-win64/chrome.exe
+[blok 1] SSG>SSR KELUAR :: SSR TTFB=223 FCP=906 LCP=911 | SSG TTFB=303 FCP=1031 LCP=1236
+[blok 2] SSR>SSG valid :: SSR TTFB=344 FCP=1005 LCP=1215 | SSG TTFB=287 FCP=993 LCP=1193
+[blok 3] SSG>SSR valid :: SSR TTFB=241 FCP=900 LCP=905 | SSG TTFB=275 FCP=981 LCP=1176
+[blok 4] SSR>SSG valid :: SSR TTFB=284 FCP=953 LCP=963 | SSG TTFB=210 FCP=931 LCP=936
+[blok 5] SSR>SSG valid :: SSR TTFB=186 FCP=874 LCP=879 | SSG TTFB=191 FCP=950 LCP=955
+[blok 6] SSG>SSR valid :: SSR TTFB=273 FCP=1011 LCP=1236 | SSG TTFB=257 FCP=947 LCP=1152
+[blok 7] SSG>SSR valid :: SSR TTFB=202 FCP=1240 LCP=1450 | SSG TTFB=201 FCP=917 LCP=987
+[blok 8] SSR>SSG valid :: SSR TTFB=211 FCP=890 LCP=1175 | SSG TTFB=269 FCP=916 LCP=920
+[blok 9] SSR>SSG valid :: SSR TTFB=233 FCP=912 LCP=1122 | SSG TTFB=166 FCP=888 LCP=893
+[blok 10] SSG>SSR valid :: SSR TTFB=125 FCP=2550 LCP=2550 | SSG TTFB=258 FCP=964 LCP=969
+[blok 11] SSG>SSR valid :: SSR TTFB=216 FCP=919 LCP=924 | SSG TTFB=242 FCP=964 LCP=969
+[blok 12] SSR>SSG valid :: SSR TTFB=157 FCP=961 LCP=1171 | SSG TTFB=237 FCP=919 LCP=1129
+[blok 13] SSG>SSR valid :: SSR TTFB=199 FCP=956 LCP=961 | SSG TTFB=190 FCP=922 LCP=932
+[blok 14] SSR>SSG valid :: SSR TTFB=351 FCP=1013 LCP=1218 | SSG TTFB=311 FCP=1023 LCP=1028
+Selesai: 13 pasangan valid, 1 keluar, 14 blok. Data: results\variasi-api-dekat-cepat\runs.csv
+
+$ node experiment/run-audits.mjs --base-url https://skripsi-ssr-ssrg.vercel.app --mode variasi --pairs 13 --session variasi-berat-bawaan --seed 805 --order seimbang --profil bawaan --varian berat --chrome-path C:/Users/sandya/Documents/Skripsi/chrome-for-testing-156/chrome-win64/chrome.exe
+[blok 1] SSG>SSR valid :: SSR TTFB=122 FCP=1822 LCP=1847 | SSG TTFB=202 FCP=1893 LCP=1913
+[blok 2] SSR>SSG valid :: SSR TTFB=312 FCP=2073 LCP=2103 | SSG TTFB=228 FCP=1934 LCP=1954
+[blok 3] SSG>SSR valid :: SSR TTFB=250 FCP=1990 LCP=2010 | SSG TTFB=255 FCP=1940 LCP=1965
+[blok 4] SSR>SSG valid :: SSR TTFB=243 FCP=1916 LCP=1941 | SSG TTFB=360 FCP=2133 LCP=2138
+[blok 5] SSR>SSG valid :: SSR TTFB=213 FCP=1941 LCP=1971 | SSG TTFB=191 FCP=1872 LCP=1902
+[blok 6] SSG>SSR valid :: SSR TTFB=296 FCP=2030 LCP=2055 | SSG TTFB=181 FCP=1985 LCP=2190
+[blok 7] SSG>SSR valid :: SSR TTFB=247 FCP=1897 LCP=1917 | SSG TTFB=137 FCP=1874 LCP=1904
+[blok 8] SSR>SSG valid :: SSR TTFB=211 FCP=1899 LCP=1914 | SSG TTFB=255 FCP=1973 LCP=2003
+[blok 9] SSR>SSG valid :: SSR TTFB=214 FCP=1909 LCP=1929 | SSG TTFB=313 FCP=1955 LCP=1995
+[blok 10] SSG>SSR valid :: SSR TTFB=293 FCP=1968 LCP=1993 | SSG TTFB=187 FCP=1972 LCP=1977
+[blok 11] SSR>SSG valid :: SSR TTFB=278 FCP=2037 LCP=2052 | SSG TTFB=134 FCP=1898 LCP=1918
+[blok 12] SSG>SSR valid :: SSR TTFB=223 FCP=1920 LCP=1945 | SSG TTFB=204 FCP=1901 LCP=1926
+[blok 13] SSR>SSG KELUAR :: SSR TTFB=249 FCP=1987 LCP=2012 | SSG TTFB=201 FCP=1938 LCP=1968
+[blok 14] SSG>SSR valid :: SSR TTFB=319 FCP=2064 LCP=2089 | SSG TTFB=204 FCP=1917 LCP=1952
+Selesai: 13 pasangan valid, 1 keluar, 14 blok. Data: results\variasi-berat-bawaan\runs.csv
+
+$ node experiment/run-audits.mjs --base-url https://skripsi-ssr-ssrg.vercel.app --mode variasi --pairs 13 --session variasi-api-jauh-cepat --seed 813 --order seimbang --profil cepat --varian api-jauh --chrome-path C:/Users/sandya/Documents/Skripsi/chrome-for-testing-156/chrome-win64/chrome.exe
+[blok 1] SSR>SSG valid :: SSR TTFB=215 FCP=1150 LCP=1370 | SSG TTFB=291 FCP=995 LCP=1200
+[blok 2] SSG>SSR valid :: SSR TTFB=216 FCP=1107 LCP=1332 | SSG TTFB=224 FCP=916 LCP=921
+[blok 3] SSG>SSR valid :: SSR TTFB=125 FCP=995 LCP=1205 | SSG TTFB=210 FCP=918 LCP=923
+[blok 4] SSR>SSG valid :: SSR TTFB=207 FCP=1060 LCP=1264 | SSG TTFB=201 FCP=899 LCP=903
+[blok 5] SSR>SSG valid :: SSR TTFB=201 FCP=1081 LCP=1286 | SSG TTFB=241 FCP=968 LCP=973
+[blok 6] SSG>SSR valid :: SSR TTFB=325 FCP=1207 LCP=1412 | SSG TTFB=206 FCP=940 LCP=945
+[blok 7] SSR>SSG valid :: SSR TTFB=126 FCP=1011 LCP=1016 | SSG TTFB=335 FCP=1047 LCP=1052
+[blok 8] SSG>SSR valid :: SSR TTFB=223 FCP=1096 LCP=1301 | SSG TTFB=307 FCP=1051 LCP=1056
+[blok 9] SSR>SSG valid :: SSR TTFB=163 FCP=1107 LCP=1312 | SSG TTFB=206 FCP=929 LCP=939
+[blok 10] SSG>SSR valid :: SSR TTFB=300 FCP=1146 LCP=1356 | SSG TTFB=239 FCP=934 LCP=939
+[blok 11] SSG>SSR valid :: SSR TTFB=118 FCP=1010 LCP=1220 | SSG TTFB=283 FCP=999 LCP=1004
+[blok 12] SSR>SSG valid :: SSR TTFB=204 FCP=1100 LCP=1104 | SSG TTFB=226 FCP=937 LCP=942
+[blok 13] SSR>SSG valid :: SSR TTFB=301 FCP=1153 LCP=1358 | SSG TTFB=386 FCP=1066 LCP=1071
+Selesai: 13 pasangan valid, 0 keluar, 13 blok. Data: results\variasi-api-jauh-cepat\runs.csv
+
+$ node experiment/run-audits.mjs --base-url https://skripsi-ssr-ssrg.vercel.app --mode variasi --pairs 13 --session variasi-api-jauh-bawaan --seed 803 --order seimbang --profil bawaan --varian api-jauh --chrome-path C:/Users/sandya/Documents/Skripsi/chrome-for-testing-156/chrome-win64/chrome.exe
+[blok 1] SSG>SSR valid :: SSR TTFB=120 FCP=1709 LCP=1889 | SSG TTFB=203 FCP=1761 LCP=2006
+[blok 2] SSR>SSG valid :: SSR TTFB=251 FCP=1828 LCP=2068 | SSG TTFB=194 FCP=1776 LCP=1885
+[blok 3] SSG>SSR valid :: SSR TTFB=325 FCP=1893 LCP=2113 | SSG TTFB=196 FCP=1802 LCP=2017
+[blok 4] SSR>SSG valid :: SSR TTFB=214 FCP=1762 LCP=2002 | SSG TTFB=249 FCP=1823 LCP=2063
+[blok 5] SSR>SSG valid :: SSR TTFB=123 FCP=1655 LCP=1895 | SSG TTFB=217 FCP=1809 LCP=1994
+[blok 6] SSG>SSR valid :: SSR TTFB=309 FCP=1846 LCP=2066 | SSG TTFB=270 FCP=1886 LCP=1986
+[blok 7] SSR>SSG valid :: SSR TTFB=187 FCP=1701 LCP=1896 | SSG TTFB=279 FCP=1828 LCP=2068
+[blok 8] SSG>SSR valid :: SSR TTFB=246 FCP=1784 LCP=2008 | SSG TTFB=208 FCP=1879 LCP=2104
+[blok 9] SSG>SSR valid :: SSR TTFB=162 FCP=1901 LCP=2081 | SSG TTFB=240 FCP=1835 LCP=2020
+[blok 10] SSR>SSG valid :: SSR TTFB=200 FCP=1748 LCP=1933 | SSG TTFB=256 FCP=1843 LCP=2063
+[blok 11] SSR>SSG valid :: SSR TTFB=209 FCP=1788 LCP=1893 | SSG TTFB=130 FCP=1683 LCP=1898
+[blok 12] SSG>SSR valid :: SSR TTFB=166 FCP=1708 LCP=1813 | SSG TTFB=122 FCP=1725 LCP=1750
+[blok 13] SSR>SSG valid :: SSR TTFB=246 FCP=1826 LCP=1931 | SSG TTFB=118 FCP=1716 LCP=1821
+Selesai: 13 pasangan valid, 0 keluar, 13 blok. Data: results\variasi-api-jauh-bawaan\runs.csv
+
+$ node experiment/cek-waktu-server.mjs --base-url https://skripsi-ssr-ssrg.vercel.app --seed 822 --label akhir
+dasar: median sampai 200 SSR 60 ms, SSG 37.4 ms
+api-dekat: median sampai 200 SSR 92.6 ms, SSG 37.6 ms
+api-jauh: median sampai 200 SSR 307.9 ms, SSG 36.5 ms
+sedang: median sampai 200 SSR 64.6 ms, SSG 38.9 ms
+berat: median sampai 200 SSR 74.2 ms, SSG 39.2 ms
+Data: results\waktu-server-variasi\akhir-2026-12-17T10-22-09-772Z.json
+
+Selesai seluruh pengujian variasi.
+selesai dengan status 0

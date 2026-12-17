@@ -1,0 +1,1698 @@
+{
+  "sesi": {
+    "dasar-bawaan": {
+      "pasangan_valid": 13,
+      "blok_dijalankan": 13,
+      "alasan_keluar": [],
+      "ssr_lebih_dahulu": 7,
+      "versi_chrome": [
+        "156.0.0.0"
+      ],
+      "throttling": [
+        {
+          "requestLatencyMs": 562.5,
+          "downloadKbps": 1474.5600000000002,
+          "cpuSlowdown": 4
+        }
+      ],
+      "waktu": [
+        "2026-12-17T08:17:37.162Z",
+        "2026-12-17T08:32:22.001Z"
+      ],
+      "x_vercel_cache": {
+        "SSG": [
+          "HIT"
+        ],
+        "SSR": [
+          "MISS"
+        ]
+      },
+      "elemen_lcp_lain": 0,
+      "median_per_kondisi": {
+        "ttfb": {
+          "SSR": 248.0,
+          "SSG": 223.0
+        },
+        "fcp": {
+          "SSR": 1783.0,
+          "SSG": 1802.0
+        },
+        "lcp": {
+          "SSR": 2010.0,
+          "SSG": 1982.0
+        }
+      },
+      "elemen_dom": {
+        "SSR": 112.0,
+        "SSG": 114.0
+      },
+      "byte_dokumen": {
+        "SSR": 4513.0,
+        "SSG": 4519.0
+      },
+      "dokumen_selesai": {
+        "SSR": 802.602999985218,
+        "SSG": 785.3390001058578
+      },
+      "durasi_data_ms": {
+        "SSR": 2.7,
+        "SSG": 36.9
+      },
+      "sumber_data": [
+        "lokal"
+      ],
+      "jeda_ttfb_ke_dokumen": {
+        "SSR": {
+          "median": 555.6959999799728,
+          "min": 545.8880000114441,
+          "max": 566.625
+        },
+        "SSG": {
+          "median": 563.1170000433922,
+          "min": 552.4139999747276,
+          "max": 577.910000026226
+        }
+      },
+      "ttfb": {
+        "n": 13,
+        "hodges_lehmann": 24.0,
+        "ci95": [
+          -22.5,
+          77.0
+        ],
+        "median": 28.0,
+        "p_wilcoxon": 0.21630859375,
+        "uji_tanda": "5/13",
+        "p_uji_tanda": 0.5810546875,
+        "p_tost_100": 0.008544921875
+      },
+      "fcp": {
+        "n": 13,
+        "hodges_lehmann": 2.0,
+        "ci95": [
+          -61.0,
+          52.0
+        ],
+        "median": 8.0,
+        "p_wilcoxon": 0.9374489089506656,
+        "uji_tanda": "5/12",
+        "p_uji_tanda": 0.7744140625,
+        "p_tost_100": 0.0107421875
+      },
+      "lcp": {
+        "n": 13,
+        "hodges_lehmann": 47.0,
+        "ci95": [
+          -62.5,
+          92.0
+        ],
+        "median": 56.0,
+        "p_wilcoxon": 0.454833984375,
+        "uji_tanda": "4/13",
+        "p_uji_tanda": 0.266845703125,
+        "p_tost_100": 0.016357421875
+      },
+      "dokumen_selesai_selisih": {
+        "n": 13,
+        "hodges_lehmann": 14.737500011920929,
+        "ci95": [
+          -32.51400005817413,
+          66.72649994492531
+        ],
+        "median": 28.308999955654144,
+        "p_wilcoxon": 0.497314453125,
+        "uji_tanda": "5/13",
+        "p_uji_tanda": 0.5810546875,
+        "p_tost_100": 0.008544921875
+      }
+    },
+    "api-dekat-bawaan": {
+      "pasangan_valid": 13,
+      "blok_dijalankan": 13,
+      "alasan_keluar": [],
+      "ssr_lebih_dahulu": 7,
+      "versi_chrome": [
+        "156.0.0.0"
+      ],
+      "throttling": [
+        {
+          "requestLatencyMs": 562.5,
+          "downloadKbps": 1474.5600000000002,
+          "cpuSlowdown": 4
+        }
+      ],
+      "waktu": [
+        "2026-12-17T08:02:05.416Z",
+        "2026-12-17T08:16:54.493Z"
+      ],
+      "x_vercel_cache": {
+        "SSG": [
+          "HIT"
+        ],
+        "SSR": [
+          "MISS"
+        ]
+      },
+      "elemen_lcp_lain": 0,
+      "median_per_kondisi": {
+        "ttfb": {
+          "SSR": 263.0,
+          "SSG": 220.0
+        },
+        "fcp": {
+          "SSR": 1795.0,
+          "SSG": 1780.0
+        },
+        "lcp": {
+          "SSR": 1953.0,
+          "SSG": 1990.0
+        }
+      },
+      "elemen_dom": {
+        "SSR": 112.0,
+        "SSG": 114.0
+      },
+      "byte_dokumen": {
+        "SSR": 4529.0,
+        "SSG": 4542.0
+      },
+      "dokumen_selesai": {
+        "SSR": 819.5449999570847,
+        "SSG": 781.1950000524521
+      },
+      "durasi_data_ms": {
+        "SSR": 33.9,
+        "SSG": 420.7
+      },
+      "sumber_data": [
+        "sin1"
+      ],
+      "jeda_ttfb_ke_dokumen": {
+        "SSR": {
+          "median": 557.0370000004768,
+          "min": 546.8539999723434,
+          "max": 567.6269999742508
+        },
+        "SSG": {
+          "median": 562.1389999985695,
+          "min": 553.2319999933243,
+          "max": 570.7509999871254
+        }
+      },
+      "ttfb": {
+        "n": 13,
+        "hodges_lehmann": 26.5,
+        "ci95": [
+          -36.0,
+          88.0
+        ],
+        "median": 0.0,
+        "p_wilcoxon": 0.43276758066778476,
+        "uji_tanda": "6/12",
+        "p_uji_tanda": 1.0,
+        "p_tost_100": 0.0052490234375
+      },
+      "fcp": {
+        "n": 13,
+        "hodges_lehmann": -1.0,
+        "ci95": [
+          -55.5,
+          53.0
+        ],
+        "median": -17.0,
+        "p_wilcoxon": 1.0,
+        "uji_tanda": "7/13",
+        "p_uji_tanda": 1.0,
+        "p_tost_100": 0.0030517578125
+      },
+      "lcp": {
+        "n": 13,
+        "hodges_lehmann": -29.5,
+        "ci95": [
+          -78.0,
+          20.0
+        ],
+        "median": -32.0,
+        "p_wilcoxon": 0.454833984375,
+        "uji_tanda": "8/13",
+        "p_uji_tanda": 0.5810546875,
+        "p_tost_100": 0.008544921875
+      },
+      "dokumen_selesai_selisih": {
+        "n": 13,
+        "hodges_lehmann": 22.780000030994415,
+        "ci95": [
+          -40.707500010728836,
+          86.64100003242493
+        ],
+        "median": -6.005999982357025,
+        "p_wilcoxon": 0.684814453125,
+        "uji_tanda": "7/13",
+        "p_uji_tanda": 1.0,
+        "p_tost_100": 0.0040283203125
+      }
+    },
+    "api-jauh-bawaan": {
+      "pasangan_valid": 13,
+      "blok_dijalankan": 13,
+      "alasan_keluar": [],
+      "ssr_lebih_dahulu": 7,
+      "versi_chrome": [
+        "156.0.0.0"
+      ],
+      "throttling": [
+        {
+          "requestLatencyMs": 562.5,
+          "downloadKbps": 1474.5600000000002,
+          "cpuSlowdown": 4
+        }
+      ],
+      "waktu": [
+        "2026-12-17T10:06:35.922Z",
+        "2026-12-17T10:21:40.786Z"
+      ],
+      "x_vercel_cache": {
+        "SSG": [
+          "HIT"
+        ],
+        "SSR": [
+          "MISS"
+        ]
+      },
+      "elemen_lcp_lain": 0,
+      "median_per_kondisi": {
+        "ttfb": {
+          "SSR": 209.0,
+          "SSG": 208.0
+        },
+        "fcp": {
+          "SSR": 1784.0,
+          "SSG": 1809.0
+        },
+        "lcp": {
+          "SSR": 1933.0,
+          "SSG": 2006.0
+        }
+      },
+      "elemen_dom": {
+        "SSR": 112.0,
+        "SSG": 114.0
+      },
+      "byte_dokumen": {
+        "SSR": 4553.0,
+        "SSG": 4566.0
+      },
+      "dokumen_selesai": {
+        "SSR": 782.4110000133514,
+        "SSG": 774.2540000677109
+      },
+      "durasi_data_ms": {
+        "SSR": 258.7,
+        "SSG": 137.8
+      },
+      "sumber_data": [
+        "iad1"
+      ],
+      "jeda_ttfb_ke_dokumen": {
+        "SSR": {
+          "median": 568.7820000052452,
+          "min": 558.6010000109673,
+          "max": 582.555999994278
+        },
+        "SSG": {
+          "median": 566.9339999556541,
+          "min": 561.2350000143051,
+          "max": 575.9729999899864
+        }
+      },
+      "ttfb": {
+        "n": 13,
+        "hodges_lehmann": 1.5,
+        "ci95": [
+          -56.5,
+          58.5
+        ],
+        "median": 38.0,
+        "p_wilcoxon": 0.892578125,
+        "uji_tanda": "6/13",
+        "p_uji_tanda": 1.0,
+        "p_tost_100": 0.001220703125
+      },
+      "fcp": {
+        "n": 13,
+        "hodges_lehmann": -17.0,
+        "ci95": [
+          -78.0,
+          37.0
+        ],
+        "median": -40.0,
+        "p_wilcoxon": 0.587890625,
+        "uji_tanda": "8/13",
+        "p_uji_tanda": 0.5810546875,
+        "p_tost_100": 0.0040283203125
+      },
+      "lcp": {
+        "n": 13,
+        "hodges_lehmann": -9.5,
+        "ci95": [
+          -89.0,
+          71.5
+        ],
+        "median": -5.0,
+        "p_wilcoxon": 0.7353515625,
+        "uji_tanda": "7/13",
+        "p_uji_tanda": 1.0,
+        "p_tost_100": 0.0107421875
+      },
+      "dokumen_selesai_selisih": {
+        "n": 13,
+        "hodges_lehmann": 5.4510000348091125,
+        "ci95": [
+          -51.23649996519089,
+          60.5730000436306
+        ],
+        "median": 26.513000011444092,
+        "p_wilcoxon": 0.83935546875,
+        "uji_tanda": "6/13",
+        "p_uji_tanda": 1.0,
+        "p_tost_100": 0.0008544921875
+      }
+    },
+    "sedang-bawaan": {
+      "pasangan_valid": 13,
+      "blok_dijalankan": 13,
+      "alasan_keluar": [],
+      "ssr_lebih_dahulu": 7,
+      "versi_chrome": [
+        "156.0.0.0"
+      ],
+      "throttling": [
+        {
+          "requestLatencyMs": 562.5,
+          "downloadKbps": 1474.5600000000002,
+          "cpuSlowdown": 4
+        }
+      ],
+      "waktu": [
+        "2026-12-17T08:48:07.441Z",
+        "2026-12-17T09:03:11.064Z"
+      ],
+      "x_vercel_cache": {
+        "SSG": [
+          "HIT"
+        ],
+        "SSR": [
+          "MISS"
+        ]
+      },
+      "elemen_lcp_lain": 0,
+      "median_per_kondisi": {
+        "ttfb": {
+          "SSR": 247.0,
+          "SSG": 261.0
+        },
+        "fcp": {
+          "SSR": 1857.0,
+          "SSG": 1884.0
+        },
+        "lcp": {
+          "SSR": 1966.0,
+          "SSG": 1987.0
+        }
+      },
+      "elemen_dom": {
+        "SSR": 595.0,
+        "SSG": 598.0
+      },
+      "byte_dokumen": {
+        "SSR": 8626.0,
+        "SSG": 8651.0
+      },
+      "dokumen_selesai": {
+        "SSR": 822.7009999155998,
+        "SSG": 847.8069999814034
+      },
+      "durasi_data_ms": {
+        "SSR": 4.1,
+        "SSG": 12.7
+      },
+      "sumber_data": [
+        "lokal"
+      ],
+      "jeda_ttfb_ke_dokumen": {
+        "SSR": {
+          "median": 579.1899999976158,
+          "min": 568.0749999880792,
+          "max": 587.7180000543594
+        },
+        "SSG": {
+          "median": 583.1489999890327,
+          "min": 574.7960000038147,
+          "max": 591.9909999966621
+        }
+      },
+      "ttfb": {
+        "n": 13,
+        "hodges_lehmann": -16.0,
+        "ci95": [
+          -103.0,
+          44.0
+        ],
+        "median": -14.0,
+        "p_wilcoxon": 0.454833984375,
+        "uji_tanda": "7/13",
+        "p_uji_tanda": 1.0,
+        "p_tost_100": 0.0340576171875
+      },
+      "fcp": {
+        "n": 13,
+        "hodges_lehmann": -31.5,
+        "ci95": [
+          -124.0,
+          51.0
+        ],
+        "median": -21.0,
+        "p_wilcoxon": 0.454833984375,
+        "uji_tanda": "7/13",
+        "p_uji_tanda": 1.0,
+        "p_tost_100": 0.0635986328125
+      },
+      "lcp": {
+        "n": 13,
+        "hodges_lehmann": -85.0,
+        "ci95": [
+          -178.5,
+          25.5
+        ],
+        "median": -21.0,
+        "p_wilcoxon": 0.305419921875,
+        "uji_tanda": "7/13",
+        "p_uji_tanda": 1.0,
+        "p_tost_100": 0.4462890625
+      },
+      "dokumen_selesai_selisih": {
+        "n": 13,
+        "hodges_lehmann": -24.681999921798763,
+        "ci95": [
+          -110.70300009846687,
+          44.66049998998642
+        ],
+        "median": -25.106000065803528,
+        "p_wilcoxon": 0.414306640625,
+        "uji_tanda": "7/13",
+        "p_uji_tanda": 1.0,
+        "p_tost_100": 0.0340576171875
+      }
+    },
+    "berat-bawaan": {
+      "pasangan_valid": 13,
+      "blok_dijalankan": 14,
+      "alasan_keluar": [
+        "instans-berganti"
+      ],
+      "ssr_lebih_dahulu": 6,
+      "versi_chrome": [
+        "156.0.0.0"
+      ],
+      "throttling": [
+        {
+          "requestLatencyMs": 562.5,
+          "downloadKbps": 1474.5600000000002,
+          "cpuSlowdown": 4
+        }
+      ],
+      "waktu": [
+        "2026-12-17T09:34:27.100Z",
+        "2026-12-17T09:50:49.850Z"
+      ],
+      "x_vercel_cache": {
+        "SSG": [
+          "HIT"
+        ],
+        "SSR": [
+          "MISS"
+        ]
+      },
+      "elemen_lcp_lain": 0,
+      "median_per_kondisi": {
+        "ttfb": {
+          "SSR": 247.0,
+          "SSG": 204.0
+        },
+        "fcp": {
+          "SSR": 1941.0,
+          "SSG": 1934.0
+        },
+        "lcp": {
+          "SSR": 1971.0,
+          "SSG": 1954.0
+        }
+      },
+      "elemen_dom": {
+        "SSR": 1717.0,
+        "SSG": 1721.0
+      },
+      "byte_dokumen": {
+        "SSR": 15156.0,
+        "SSG": 15281.0
+      },
+      "dokumen_selesai": {
+        "SSR": 869.4480000138283,
+        "SSG": 819.0889999866486
+      },
+      "durasi_data_ms": {
+        "SSR": 4.5,
+        "SSG": 13.6
+      },
+      "sumber_data": [
+        "lokal"
+      ],
+      "jeda_ttfb_ke_dokumen": {
+        "SSR": {
+          "median": 621.4159999489784,
+          "min": 614.7389999628067,
+          "max": 628.727999985218
+        },
+        "SSG": {
+          "median": 618.7089999914169,
+          "min": 610.938000023365,
+          "max": 635.9010000824928
+        }
+      },
+      "ttfb": {
+        "n": 13,
+        "hodges_lehmann": 22.5,
+        "ci95": [
+          -30.5,
+          99.5
+        ],
+        "median": 22.0,
+        "p_wilcoxon": 0.2734375,
+        "uji_tanda": "5/13",
+        "p_uji_tanda": 0.5810546875,
+        "p_tost_100": 0.0198974609375
+      },
+      "fcp": {
+        "n": 13,
+        "hodges_lehmann": 32.0,
+        "ci95": [
+          -39.0,
+          81.0
+        ],
+        "median": 23.0,
+        "p_wilcoxon": 0.541748046875,
+        "uji_tanda": "5/13",
+        "p_uji_tanda": 0.5810546875,
+        "p_tost_100": 0.0040283203125
+      },
+      "lcp": {
+        "n": 13,
+        "hodges_lehmann": 7.0,
+        "ci95": [
+          -66.0,
+          76.5
+        ],
+        "median": 16.0,
+        "p_wilcoxon": 0.83935546875,
+        "uji_tanda": "5/13",
+        "p_uji_tanda": 0.5810546875,
+        "p_tost_100": 0.0040283203125
+      },
+      "dokumen_selesai_selisih": {
+        "n": 13,
+        "hodges_lehmann": 26.68099996447563,
+        "ci95": [
+          -27.89500004053116,
+          100.77750003337854
+        ],
+        "median": 28.169000029563904,
+        "p_wilcoxon": 0.19091796875,
+        "uji_tanda": "4/13",
+        "p_uji_tanda": 0.266845703125,
+        "p_tost_100": 0.0286865234375
+      }
+    },
+    "dasar-cepat": {
+      "pasangan_valid": 13,
+      "blok_dijalankan": 13,
+      "alasan_keluar": [],
+      "ssr_lebih_dahulu": 7,
+      "versi_chrome": [
+        "156.0.0.0"
+      ],
+      "throttling": [
+        {
+          "requestLatencyMs": 150,
+          "downloadKbps": 9216,
+          "cpuSlowdown": 4
+        }
+      ],
+      "waktu": [
+        "2026-12-17T09:03:54.510Z",
+        "2026-12-17T09:17:54.202Z"
+      ],
+      "x_vercel_cache": {
+        "SSG": [
+          "HIT"
+        ],
+        "SSR": [
+          "MISS"
+        ]
+      },
+      "elemen_lcp_lain": 0,
+      "median_per_kondisi": {
+        "ttfb": {
+          "SSR": 221.0,
+          "SSG": 270.0
+        },
+        "fcp": {
+          "SSR": 907.0,
+          "SSG": 977.0
+        },
+        "lcp": {
+          "SSR": 989.0,
+          "SSG": 986.0
+        }
+      },
+      "elemen_dom": {
+        "SSR": 112.0,
+        "SSG": 114.0
+      },
+      "byte_dokumen": {
+        "SSR": 4513.0,
+        "SSG": 4519.0
+      },
+      "dokumen_selesai": {
+        "SSR": 348.12599992752075,
+        "SSG": 398.7059999704361
+      },
+      "durasi_data_ms": {
+        "SSR": 2.4,
+        "SSG": 36.9
+      },
+      "sumber_data": [
+        "lokal"
+      ],
+      "jeda_ttfb_ke_dokumen": {
+        "SSR": {
+          "median": 130.66200006008148,
+          "min": 120.19500005245209,
+          "max": 135.82499992847443
+        },
+        "SSG": {
+          "median": 130.96999996900558,
+          "min": 124.07699996232986,
+          "max": 138.72400003671646
+        }
+      },
+      "ttfb": {
+        "n": 13,
+        "hodges_lehmann": -18.0,
+        "ci95": [
+          -81.0,
+          29.0
+        ],
+        "median": -27.0,
+        "p_wilcoxon": 0.19091796875,
+        "uji_tanda": "7/13",
+        "p_uji_tanda": 1.0,
+        "p_tost_100": 0.0067138671875
+      },
+      "fcp": {
+        "n": 13,
+        "hodges_lehmann": -28.5,
+        "ci95": [
+          -107.0,
+          44.0
+        ],
+        "median": -25.0,
+        "p_wilcoxon": 0.480176889906077,
+        "uji_tanda": "7/12",
+        "p_uji_tanda": 0.7744140625,
+        "p_tost_100": 0.054931640625
+      },
+      "lcp": {
+        "n": 13,
+        "hodges_lehmann": 32.5,
+        "ci95": [
+          -36.5,
+          106.0
+        ],
+        "median": 26.0,
+        "p_wilcoxon": 0.2734375,
+        "uji_tanda": "4/13",
+        "p_uji_tanda": 0.266845703125,
+        "p_tost_100": 0.0340576171875
+      },
+      "dokumen_selesai_selisih": {
+        "n": 13,
+        "hodges_lehmann": -22.205000013113022,
+        "ci95": [
+          -82.33049997687341,
+          23.8235000371933
+        ],
+        "median": -27.073999941348973,
+        "p_wilcoxon": 0.167724609375,
+        "uji_tanda": "7/13",
+        "p_uji_tanda": 1.0,
+        "p_tost_100": 0.0107421875
+      }
+    },
+    "api-dekat-cepat": {
+      "pasangan_valid": 13,
+      "blok_dijalankan": 14,
+      "alasan_keluar": [
+        "instans-api-berganti"
+      ],
+      "ssr_lebih_dahulu": 7,
+      "versi_chrome": [
+        "156.0.0.0"
+      ],
+      "throttling": [
+        {
+          "requestLatencyMs": 150,
+          "downloadKbps": 9216,
+          "cpuSlowdown": 4
+        }
+      ],
+      "waktu": [
+        "2026-12-17T09:18:35.086Z",
+        "2026-12-17T09:33:46.329Z"
+      ],
+      "x_vercel_cache": {
+        "SSG": [
+          "HIT"
+        ],
+        "SSR": [
+          "MISS"
+        ]
+      },
+      "elemen_lcp_lain": 0,
+      "median_per_kondisi": {
+        "ttfb": {
+          "SSR": 216.0,
+          "SSG": 242.0
+        },
+        "fcp": {
+          "SSR": 956.0,
+          "SSG": 947.0
+        },
+        "lcp": {
+          "SSR": 1171.0,
+          "SSG": 969.0
+        }
+      },
+      "elemen_dom": {
+        "SSR": 112.0,
+        "SSG": 114.0
+      },
+      "byte_dokumen": {
+        "SSR": 4530.0,
+        "SSG": 4542.0
+      },
+      "dokumen_selesai": {
+        "SSR": 366.4929999709129,
+        "SSG": 374.4490000009537
+      },
+      "durasi_data_ms": {
+        "SSR": 30.8,
+        "SSG": 420.7
+      },
+      "sumber_data": [
+        "sin1"
+      ],
+      "jeda_ttfb_ke_dokumen": {
+        "SSR": {
+          "median": 131.2059999704361,
+          "min": 118.05099999904633,
+          "max": 490.8139999508858
+        },
+        "SSG": {
+          "median": 133.65299999713898,
+          "min": 122.67900002002722,
+          "max": 149.99099999666214
+        }
+      },
+      "ttfb": {
+        "n": 13,
+        "hodges_lehmann": -2.0,
+        "ci95": [
+          -42.0,
+          34.0
+        ],
+        "median": 1.0,
+        "p_wilcoxon": 0.946044921875,
+        "uji_tanda": "6/13",
+        "p_uji_tanda": 1.0,
+        "p_tost_100": 0.0003662109375
+      },
+      "fcp": {
+        "n": 13,
+        "hodges_lehmann": 18.0,
+        "ci95": [
+          -26.0,
+          173.5
+        ],
+        "median": 22.0,
+        "p_wilcoxon": 0.497314453125,
+        "uji_tanda": "5/13",
+        "p_uji_tanda": 0.5810546875,
+        "p_tost_100": 0.0838623046875
+      },
+      "lcp": {
+        "n": 13,
+        "hodges_lehmann": 105.0,
+        "ci95": [
+          -11.5,
+          273.5
+        ],
+        "median": 42.0,
+        "p_wilcoxon": 0.10986328125,
+        "uji_tanda": "3/13",
+        "p_uji_tanda": 0.09228515625,
+        "p_tost_100": 0.5269775390625
+      },
+      "dokumen_selesai_selisih": {
+        "n": 13,
+        "hodges_lehmann": 4.760000020265579,
+        "ci95": [
+          -41.500500082969666,
+          63.70599997043607
+        ],
+        "median": 13.961999952793121,
+        "p_wilcoxon": 0.83935546875,
+        "uji_tanda": "6/13",
+        "p_uji_tanda": 1.0,
+        "p_tost_100": 0.0107421875
+      }
+    },
+    "api-jauh-cepat": {
+      "pasangan_valid": 13,
+      "blok_dijalankan": 13,
+      "alasan_keluar": [],
+      "ssr_lebih_dahulu": 7,
+      "versi_chrome": [
+        "156.0.0.0"
+      ],
+      "throttling": [
+        {
+          "requestLatencyMs": 150,
+          "downloadKbps": 9216,
+          "cpuSlowdown": 4
+        }
+      ],
+      "waktu": [
+        "2026-12-17T09:51:35.837Z",
+        "2026-12-17T10:05:54.222Z"
+      ],
+      "x_vercel_cache": {
+        "SSG": [
+          "HIT"
+        ],
+        "SSR": [
+          "MISS"
+        ]
+      },
+      "elemen_lcp_lain": 0,
+      "median_per_kondisi": {
+        "ttfb": {
+          "SSR": 207.0,
+          "SSG": 239.0
+        },
+        "fcp": {
+          "SSR": 1100.0,
+          "SSG": 940.0
+        },
+        "lcp": {
+          "SSR": 1301.0,
+          "SSG": 945.0
+        }
+      },
+      "elemen_dom": {
+        "SSR": 112.0,
+        "SSG": 114.0
+      },
+      "byte_dokumen": {
+        "SSR": 4553.0,
+        "SSG": 4566.0
+      },
+      "dokumen_selesai": {
+        "SSR": 525.0499999523163,
+        "SSG": 364.34099996089935
+      },
+      "durasi_data_ms": {
+        "SSR": 262.5,
+        "SSG": 137.8
+      },
+      "sumber_data": [
+        "iad1"
+      ],
+      "jeda_ttfb_ke_dokumen": {
+        "SSR": {
+          "median": 316.0989999771118,
+          "min": 308.6930000185967,
+          "max": 347.16600000858307
+        },
+        "SSG": {
+          "median": 132.1829999685288,
+          "min": 119.36100000143051,
+          "max": 147.4520000815392
+        }
+      },
+      "ttfb": {
+        "n": 13,
+        "hodges_lehmann": -46.5,
+        "ci95": [
+          -101.5,
+          6.0
+        ],
+        "median": -43.0,
+        "p_wilcoxon": 0.057373046875,
+        "uji_tanda": "10/13",
+        "p_uji_tanda": 0.09228515625,
+        "p_tost_100": 0.0286865234375
+      },
+      "fcp": {
+        "n": 13,
+        "hodges_lehmann": 127.5,
+        "ci95": [
+          71.0,
+          177.0
+        ],
+        "median": 155.0,
+        "p_wilcoxon": 0.000732421875,
+        "uji_tanda": "1/13",
+        "p_uji_tanda": 0.00341796875,
+        "p_tost_100": 0.86328125
+      },
+      "lcp": {
+        "n": 13,
+        "hodges_lehmann": 290.5,
+        "ci95": [
+          203.5,
+          365.0
+        ],
+        "median": 287.0,
+        "p_wilcoxon": 0.00048828125,
+        "uji_tanda": "1/13",
+        "p_uji_tanda": 0.00341796875,
+        "p_tost_100": 0.9993896484375
+      },
+      "dokumen_selesai_selisih": {
+        "n": 13,
+        "hodges_lehmann": 137.41249999403954,
+        "ci95": [
+          82.22149997949603,
+          187.79049998521802
+        ],
+        "median": 130.66999995708466,
+        "p_wilcoxon": 0.000732421875,
+        "uji_tanda": "1/13",
+        "p_uji_tanda": 0.00341796875,
+        "p_tost_100": 0.952880859375
+      }
+    },
+    "sedang-cepat": {
+      "pasangan_valid": 13,
+      "blok_dijalankan": 13,
+      "alasan_keluar": [],
+      "ssr_lebih_dahulu": 6,
+      "versi_chrome": [
+        "156.0.0.0"
+      ],
+      "throttling": [
+        {
+          "requestLatencyMs": 150,
+          "downloadKbps": 9216,
+          "cpuSlowdown": 4
+        }
+      ],
+      "waktu": [
+        "2026-12-17T07:47:07.055Z",
+        "2026-12-17T08:01:23.214Z"
+      ],
+      "x_vercel_cache": {
+        "SSG": [
+          "HIT"
+        ],
+        "SSR": [
+          "MISS"
+        ]
+      },
+      "elemen_lcp_lain": 0,
+      "median_per_kondisi": {
+        "ttfb": {
+          "SSR": 218.0,
+          "SSG": 208.0
+        },
+        "fcp": {
+          "SSR": 987.0,
+          "SSG": 961.0
+        },
+        "lcp": {
+          "SSR": 1157.0,
+          "SSG": 970.0
+        }
+      },
+      "elemen_dom": {
+        "SSR": 595.0,
+        "SSG": 598.0
+      },
+      "byte_dokumen": {
+        "SSR": 8626.0,
+        "SSG": 8650.0
+      },
+      "dokumen_selesai": {
+        "SSR": 348.9650000333786,
+        "SSG": 337.51499992609024
+      },
+      "durasi_data_ms": {
+        "SSR": 4.0,
+        "SSG": 12.7
+      },
+      "sumber_data": [
+        "lokal"
+      ],
+      "jeda_ttfb_ke_dokumen": {
+        "SSR": {
+          "median": 135.81300002336502,
+          "min": 124.21999996900558,
+          "max": 148.17300003767014
+        },
+        "SSG": {
+          "median": 130.51700001955032,
+          "min": 121.88100004196167,
+          "max": 144.87399995327002
+        }
+      },
+      "ttfb": {
+        "n": 13,
+        "hodges_lehmann": 12.0,
+        "ci95": [
+          -37.5,
+          63.0
+        ],
+        "median": 41.0,
+        "p_wilcoxon": 0.684814453125,
+        "uji_tanda": "5/13",
+        "p_uji_tanda": 0.5810546875,
+        "p_tost_100": 0.0008544921875
+      },
+      "fcp": {
+        "n": 13,
+        "hodges_lehmann": 40.5,
+        "ci95": [
+          -18.0,
+          95.5
+        ],
+        "median": 57.0,
+        "p_wilcoxon": 0.305419921875,
+        "uji_tanda": "4/13",
+        "p_uji_tanda": 0.266845703125,
+        "p_tost_100": 0.0133056640625
+      },
+      "lcp": {
+        "n": 13,
+        "hodges_lehmann": 173.5,
+        "ci95": [
+          95.0,
+          236.0
+        ],
+        "median": 144.0,
+        "p_wilcoxon": 0.001220703125,
+        "uji_tanda": "1/13",
+        "p_uji_tanda": 0.00341796875,
+        "p_tost_100": 0.9598388671875
+      },
+      "dokumen_selesai_selisih": {
+        "n": 13,
+        "hodges_lehmann": 17.37200003862381,
+        "ci95": [
+          -34.7749999165535,
+          64.58100008964539
+        ],
+        "median": 44.685000002384186,
+        "p_wilcoxon": 0.541748046875,
+        "uji_tanda": "5/13",
+        "p_uji_tanda": 0.5810546875,
+        "p_tost_100": 0.0008544921875
+      }
+    },
+    "berat-cepat": {
+      "pasangan_valid": 13,
+      "blok_dijalankan": 13,
+      "alasan_keluar": [],
+      "ssr_lebih_dahulu": 6,
+      "versi_chrome": [
+        "156.0.0.0"
+      ],
+      "throttling": [
+        {
+          "requestLatencyMs": 150,
+          "downloadKbps": 9216,
+          "cpuSlowdown": 4
+        }
+      ],
+      "waktu": [
+        "2026-12-17T08:33:04.958Z",
+        "2026-12-17T08:47:26.289Z"
+      ],
+      "x_vercel_cache": {
+        "SSG": [
+          "HIT"
+        ],
+        "SSR": [
+          "MISS"
+        ]
+      },
+      "elemen_lcp_lain": 0,
+      "median_per_kondisi": {
+        "ttfb": {
+          "SSR": 202.0,
+          "SSG": 257.0
+        },
+        "fcp": {
+          "SSR": 1021.0,
+          "SSG": 1065.0
+        },
+        "lcp": {
+          "SSR": 1219.0,
+          "SSG": 1107.0
+        }
+      },
+      "elemen_dom": {
+        "SSR": 1717.0,
+        "SSG": 1721.0
+      },
+      "byte_dokumen": {
+        "SSR": 15157.0,
+        "SSG": 15281.0
+      },
+      "dokumen_selesai": {
+        "SSR": 337.88200002908707,
+        "SSG": 390.3139999508858
+      },
+      "durasi_data_ms": {
+        "SSR": 7.3,
+        "SSG": 13.6
+      },
+      "sumber_data": [
+        "lokal"
+      ],
+      "jeda_ttfb_ke_dokumen": {
+        "SSR": {
+          "median": 135.88200002908707,
+          "min": 129.26700001955032,
+          "max": 146.75
+        },
+        "SSG": {
+          "median": 138.7850000262261,
+          "min": 131.23099994659424,
+          "max": 147.0320000052452
+        }
+      },
+      "ttfb": {
+        "n": 13,
+        "hodges_lehmann": -56.5,
+        "ci95": [
+          -100.0,
+          34.5
+        ],
+        "median": -77.0,
+        "p_wilcoxon": 0.09423828125,
+        "uji_tanda": "11/13",
+        "p_uji_tanda": 0.0224609375,
+        "p_tost_100": 0.02392578125
+      },
+      "fcp": {
+        "n": 13,
+        "hodges_lehmann": -34.0,
+        "ci95": [
+          -96.0,
+          98.0
+        ],
+        "median": -47.0,
+        "p_wilcoxon": 0.541748046875,
+        "uji_tanda": "8/13",
+        "p_uji_tanda": 0.5810546875,
+        "p_tost_100": 0.02392578125
+      },
+      "lcp": {
+        "n": 13,
+        "hodges_lehmann": 52.5,
+        "ci95": [
+          -58.5,
+          212.0
+        ],
+        "median": 9.0,
+        "p_wilcoxon": 0.414306640625,
+        "uji_tanda": "5/13",
+        "p_uji_tanda": 0.5810546875,
+        "p_tost_100": 0.2071533203125
+      },
+      "dokumen_selesai_selisih": {
+        "n": 13,
+        "hodges_lehmann": -54.21799999475482,
+        "ci95": [
+          -101.13299995660782,
+          22.866500049829483
+        ],
+        "median": -75.09299993515015,
+        "p_wilcoxon": 0.080322265625,
+        "uji_tanda": "11/13",
+        "p_uji_tanda": 0.0224609375,
+        "p_tost_100": 0.0340576171875
+      }
+    }
+  },
+  "antartingkat_kruskal_wallis": {
+    "sumber_data": {
+      "bawaan": {
+        "ttfb": {
+          "kruskal_h": 0.6240908312177732,
+          "p": 0.7319482855963872
+        },
+        "fcp": {
+          "kruskal_h": 0.1903137364862919,
+          "p": 0.9092302939218154
+        },
+        "lcp": {
+          "kruskal_h": 1.3365004945444436,
+          "p": 0.5126047250557768
+        }
+      },
+      "cepat": {
+        "ttfb": {
+          "kruskal_h": 2.6446181880480375,
+          "p": 0.26651917306002604
+        },
+        "fcp": {
+          "kruskal_h": 10.299408284023684,
+          "p": 0.005801120780898774
+        },
+        "lcp": {
+          "kruskal_h": 12.185798816568024,
+          "p": 0.002258850082401324
+        }
+      }
+    },
+    "kompleksitas": {
+      "bawaan": {
+        "ttfb": {
+          "kruskal_h": 2.536312240098431,
+          "p": 0.2813499192676516
+        },
+        "fcp": {
+          "kruskal_h": 1.174381826397213,
+          "p": 0.5558866273326691
+        },
+        "lcp": {
+          "kruskal_h": 3.799881632843789,
+          "p": 0.14957747149064482
+        }
+      },
+      "cepat": {
+        "ttfb": {
+          "kruskal_h": 3.452769947202021,
+          "p": 0.17792645760240677
+        },
+        "fcp": {
+          "kruskal_h": 2.698793867333192,
+          "p": 0.2593966468702437
+        },
+        "lcp": {
+          "kruskal_h": 6.521074228939422,
+          "p": 0.038367784589888515
+        }
+      }
+    }
+  },
+  "waktu_server": {
+    "akhir": {
+      "waktu": [
+        "2026-12-17T10:22:09.772Z",
+        "2026-12-17T10:25:17.134Z"
+      ],
+      "varian": {
+        "dasar": {
+          "median_SSR": 60.2,
+          "median_SSG": 37.7,
+          "ssr_lebih_lambat": "27/30",
+          "n": 30,
+          "hodges_lehmann": 21.550000000000004,
+          "ci95": [
+            16.45,
+            24.599999999999998
+          ],
+          "median": 22.650000000000002,
+          "p_wilcoxon": 4.421919584274292e-06,
+          "uji_tanda": "3/30",
+          "p_uji_tanda": 8.430331945419312e-06,
+          "median_durasi_data_SSR": 2.5,
+          "sumber_data": [
+            "lokal"
+          ],
+          "x_vercel_cache": {
+            "SSG": [
+              "HIT"
+            ],
+            "SSR": [
+              "MISS"
+            ]
+          },
+          "status": [
+            200
+          ],
+          "instans_api_berbeda": 0
+        },
+        "api-dekat": {
+          "median_SSR": 92.8,
+          "median_SSG": 38.25,
+          "ssr_lebih_lambat": "29/30",
+          "n": 30,
+          "hodges_lehmann": 53.45,
+          "ci95": [
+            46.8,
+            60.0
+          ],
+          "median": 53.39999999999999,
+          "p_wilcoxon": 4.7124922275543213e-07,
+          "uji_tanda": "1/30",
+          "p_uji_tanda": 5.774199962615967e-08,
+          "median_durasi_data_SSR": 33.65,
+          "sumber_data": [
+            "sin1"
+          ],
+          "x_vercel_cache": {
+            "SSG": [
+              "HIT"
+            ],
+            "SSR": [
+              "MISS"
+            ]
+          },
+          "status": [
+            200
+          ],
+          "instans_api_berbeda": 1
+        },
+        "api-jauh": {
+          "median_SSR": 308.29999999999995,
+          "median_SSG": 36.6,
+          "ssr_lebih_lambat": "30/30",
+          "n": 30,
+          "hodges_lehmann": 272.04999999999995,
+          "ci95": [
+            265.9,
+            278.09999999999997
+          ],
+          "median": 272.4,
+          "p_wilcoxon": 1.862645149230957e-09,
+          "uji_tanda": "0/30",
+          "p_uji_tanda": 1.862645149230957e-09,
+          "median_durasi_data_SSR": 252.10000000000002,
+          "sumber_data": [
+            "iad1"
+          ],
+          "x_vercel_cache": {
+            "SSG": [
+              "HIT"
+            ],
+            "SSR": [
+              "MISS"
+            ]
+          },
+          "status": [
+            200
+          ],
+          "instans_api_berbeda": 1
+        },
+        "sedang": {
+          "median_SSR": 64.65,
+          "median_SSG": 39.2,
+          "ssr_lebih_lambat": "26/30",
+          "n": 30,
+          "hodges_lehmann": 25.25,
+          "ci95": [
+            20.599999999999998,
+            30.800000000000004
+          ],
+          "median": 25.45,
+          "p_wilcoxon": 1.0609626770019531e-05,
+          "uji_tanda": "4/30",
+          "p_uji_tanda": 5.9476122260093696e-05,
+          "median_durasi_data_SSR": 3.6,
+          "sumber_data": [
+            "lokal"
+          ],
+          "x_vercel_cache": {
+            "SSG": [
+              "HIT"
+            ],
+            "SSR": [
+              "MISS"
+            ]
+          },
+          "status": [
+            200
+          ],
+          "instans_api_berbeda": 0
+        },
+        "berat": {
+          "median_SSR": 74.85,
+          "median_SSG": 39.55,
+          "ssr_lebih_lambat": "30/30",
+          "n": 30,
+          "hodges_lehmann": 35.849999999999994,
+          "ci95": [
+            30.050000000000004,
+            41.8
+          ],
+          "median": 33.5,
+          "p_wilcoxon": 1.862645149230957e-09,
+          "uji_tanda": "0/30",
+          "p_uji_tanda": 1.862645149230957e-09,
+          "median_durasi_data_SSR": 3.6,
+          "sumber_data": [
+            "lokal"
+          ],
+          "x_vercel_cache": {
+            "SSG": [
+              "HIT"
+            ],
+            "SSR": [
+              "MISS"
+            ]
+          },
+          "status": [
+            200
+          ],
+          "instans_api_berbeda": 0
+        }
+      },
+      "api": {
+        "/api/jauh/produk/produk-001": {
+          "region": [
+            "iad1"
+          ],
+          "x_vercel_id_awal": [
+            "sin1::iad1"
+          ],
+          "median_ms_klien": 276.6
+        },
+        "/api/produk/produk-001": {
+          "region": [
+            "sin1"
+          ],
+          "x_vercel_id_awal": [
+            "sin1::sin1"
+          ],
+          "median_ms_klien": 55.1
+        }
+      }
+    },
+    "awal": {
+      "waktu": [
+        "2026-12-17T07:43:42.341Z",
+        "2026-12-17T07:46:52.360Z"
+      ],
+      "varian": {
+        "dasar": {
+          "median_SSR": 67.94999999999999,
+          "median_SSG": 40.400000000000006,
+          "ssr_lebih_lambat": "29/30",
+          "n": 30,
+          "hodges_lehmann": 29.999999999999996,
+          "ci95": [
+            23.150000000000002,
+            37.05
+          ],
+          "median": 29.299999999999997,
+          "p_wilcoxon": 1.6391277313232422e-07,
+          "uji_tanda": "1/30",
+          "p_uji_tanda": 5.774199962615967e-08,
+          "median_durasi_data_SSR": 3.5,
+          "sumber_data": [
+            "lokal"
+          ],
+          "x_vercel_cache": {
+            "SSG": [
+              "HIT"
+            ],
+            "SSR": [
+              "MISS"
+            ]
+          },
+          "status": [
+            200
+          ],
+          "instans_api_berbeda": 0
+        },
+        "api-dekat": {
+          "median_SSR": 99.55000000000001,
+          "median_SSG": 38.849999999999994,
+          "ssr_lebih_lambat": "30/30",
+          "n": 30,
+          "hodges_lehmann": 61.60000000000001,
+          "ci95": [
+            56.60000000000001,
+            67.9
+          ],
+          "median": 61.5,
+          "p_wilcoxon": 1.862645149230957e-09,
+          "uji_tanda": "0/30",
+          "p_uji_tanda": 1.862645149230957e-09,
+          "median_durasi_data_SSR": 37.849999999999994,
+          "sumber_data": [
+            "sin1"
+          ],
+          "x_vercel_cache": {
+            "SSG": [
+              "HIT"
+            ],
+            "SSR": [
+              "MISS"
+            ]
+          },
+          "status": [
+            200
+          ],
+          "instans_api_berbeda": 1
+        },
+        "api-jauh": {
+          "median_SSR": 314.65,
+          "median_SSG": 41.15,
+          "ssr_lebih_lambat": "30/30",
+          "n": 30,
+          "hodges_lehmann": 272.5,
+          "ci95": [
+            263.05,
+            284.0
+          ],
+          "median": 272.4,
+          "p_wilcoxon": 1.862645149230957e-09,
+          "uji_tanda": "0/30",
+          "p_uji_tanda": 1.862645149230957e-09,
+          "median_durasi_data_SSR": 256.70000000000005,
+          "sumber_data": [
+            "iad1"
+          ],
+          "x_vercel_cache": {
+            "SSG": [
+              "HIT"
+            ],
+            "SSR": [
+              "MISS"
+            ]
+          },
+          "status": [
+            200
+          ],
+          "instans_api_berbeda": 1
+        },
+        "sedang": {
+          "median_SSR": 72.1,
+          "median_SSG": 40.849999999999994,
+          "ssr_lebih_lambat": "28/30",
+          "n": 30,
+          "hodges_lehmann": 32.45,
+          "ci95": [
+            26.449999999999996,
+            40.65
+          ],
+          "median": 31.249999999999996,
+          "p_wilcoxon": 9.313225746154785e-09,
+          "uji_tanda": "2/30",
+          "p_uji_tanda": 8.67992639541626e-07,
+          "median_durasi_data_SSR": 4.7,
+          "sumber_data": [
+            "lokal"
+          ],
+          "x_vercel_cache": {
+            "SSG": [
+              "HIT"
+            ],
+            "SSR": [
+              "MISS"
+            ]
+          },
+          "status": [
+            200
+          ],
+          "instans_api_berbeda": 0
+        },
+        "berat": {
+          "median_SSR": 82.3,
+          "median_SSG": 40.75,
+          "ssr_lebih_lambat": "29/30",
+          "n": 30,
+          "hodges_lehmann": 38.45,
+          "ci95": [
+            32.300000000000004,
+            45.199999999999996
+          ],
+          "median": 36.05,
+          "p_wilcoxon": 1.991167664527893e-06,
+          "uji_tanda": "1/30",
+          "p_uji_tanda": 5.774199962615967e-08,
+          "median_durasi_data_SSR": 3.8,
+          "sumber_data": [
+            "lokal"
+          ],
+          "x_vercel_cache": {
+            "SSG": [
+              "HIT"
+            ],
+            "SSR": [
+              "MISS"
+            ]
+          },
+          "status": [
+            200
+          ],
+          "instans_api_berbeda": 0
+        }
+      },
+      "api": {
+        "/api/jauh/produk/produk-001": {
+          "region": [
+            "iad1"
+          ],
+          "x_vercel_id_awal": [
+            "sin1::iad1"
+          ],
+          "median_ms_klien": 284.7
+        },
+        "/api/produk/produk-001": {
+          "region": [
+            "sin1"
+          ],
+          "x_vercel_id_awal": [
+            "sin1::sin1"
+          ],
+          "median_ms_klien": 57.9
+        }
+      }
+    }
+  }
+}
