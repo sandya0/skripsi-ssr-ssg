@@ -33,6 +33,10 @@ const { values: argumen } = parseArgs({
     // mobile tetap. Nilai mengikuti preset Lighthouse dengan faktor penyesuaian DevTools
     // (RTT x 3,75; throughput x 0,9). bawaan = mobileSlow4G, sama dengan data utama.
     profil: { type: 'string', default: 'bawaan' }, // bawaan | cepat | lambat
+    // Varian halaman (revisi pascasidang, 17 Desember 2026): kosong = route data utama
+    // (/ssr dan /ssg); selain itu /ssr-v/<varian> dan /ssg-v/<varian>, dengan varian
+    // dasar | api-dekat | api-jauh | sedang | berat (lib/varian.ts).
+    varian: { type: 'string', default: '' },
     // Chrome yang dipakai. Kosong = Chrome terpasang. Untuk menyamakan versi dengan data
     // utama (Chrome 156), gunakan Chrome for Testing 156.0.8078.80.
     'chrome-path': { type: 'string', default: '' },
@@ -84,9 +88,17 @@ function tentukanUrutan(nomorBlok) {
   return urutanGenap;
 }
 const MAKS_BLOK = Math.ceil(TARGET_PASANGAN * 1.5) + 2;
+const VARIAN_SAH = ['dasar', 'api-dekat', 'api-jauh', 'sedang', 'berat'];
+if (argumen.varian && !VARIAN_SAH.includes(argumen.varian)) {
+  console.error(`--varian harus salah satu dari: ${VARIAN_SAH.join(', ')}`);
+  process.exit(1);
+}
+const AWALAN = argumen.varian
+  ? { SSR: `/ssr-v/${argumen.varian}`, SSG: `/ssg-v/${argumen.varian}` }
+  : { SSR: '/ssr', SSG: '/ssg' };
 const URL_KONDISI = {
-  SSR: `${BASE}/ssr/${argumen.slug}`,
-  SSG: `${BASE}/ssg/${argumen.slug}`,
+  SSR: `${BASE}${AWALAN.SSR}/${argumen.slug}`,
+  SSG: `${BASE}${AWALAN.SSG}/${argumen.slug}`,
 };
 
 const folderSesi = path.join(argumen.out, argumen.session);
@@ -197,6 +209,10 @@ while (pasanganValid < TARGET_PASANGAN && blok < MAKS_BLOK) {
     alasan.SSR.push('instans-berganti');
   }
   if (sebelum.SSG.waktuRender !== sesudah.SSG.waktuRender) alasan.SSG.push('probe-ssg-berubah');
+  // Varian API: function API yang berganti instans di dalam blok menandakan cold start API.
+  if (sebelum.SSR.instansApi && sesudah.SSR.instansApi && sebelum.SSR.instansApi !== sesudah.SSR.instansApi) {
+    alasan.SSR.push('instans-api-berganti');
+  }
 
   const baris = [];
   for (const kondisi of ['SSR', 'SSG']) {
@@ -224,6 +240,11 @@ while (pasanganValid < TARGET_PASANGAN && blok < MAKS_BLOK) {
       probeSesudah: sesudah[kondisi].waktuRender,
       instansSebelum: sebelum[kondisi].instans,
       instansSesudah: sesudah[kondisi].instans,
+      durasiDataSebelum: sebelum[kondisi].durasiData,
+      durasiDataSesudah: sesudah[kondisi].durasiData,
+      sumberData: sebelum[kondisi].sumberData,
+      instansApiSebelum: sebelum[kondisi].instansApi,
+      instansApiSesudah: sesudah[kondisi].instansApi,
       seed: SEED,
       alasanEksklusi: alasan[kondisi].join('|'),
       berkasLhr: lhr ? namaBerkas : '',

@@ -24,9 +24,15 @@ export async function ambilProbe(url) {
       xVercelId: respons.headers.get('x-vercel-id') ?? '',
       waktuRender: html.match(/data-rendered-at="([^"]+)"/)?.[1] ?? '',
       instans: html.match(/data-instance="([^"]+)"/)?.[1] ?? '',
+      // Hanya pada halaman varian (revisi pascasidang): lama pengambilan data di server,
+      // asal data, dan instans function API yang melayani pengambilan tersebut.
+      durasiData: html.match(/data-durasi-data="([^"]+)"/)?.[1] ?? '',
+      sumberData: html.match(/data-sumber="([^"]+)"/)?.[1] ?? '',
+      instansApi: html.match(/data-instans-api="([^"]+)"/)?.[1] ?? '',
     };
   } catch {
-    return { status: 0, cacheControl: '', xVercelCache: '', xVercelId: '', waktuRender: '', instans: '' };
+    return { status: 0, cacheControl: '', xVercelCache: '', xVercelId: '', waktuRender: '', instans: '',
+      durasiData: '', sumberData: '', instansApi: '' };
   }
 }
 
@@ -71,6 +77,10 @@ export function ekstrakMetrik(lhr) {
     downloadKbps: throttling.downloadThroughputKbps,
     uploadKbps: throttling.uploadThroughputKbps,
     runtimeError: lhr.runtimeError?.code ?? '',
+    // Revisi pascasidang: kompleksitas halaman dan waktu dokumen selesai diterima.
+    elemenDom: lhr.audits?.['dom-size-insight']?.numericValue,
+    byteDokumen: dokumen?.transferSize,
+    dokumenSelesai: dokumen?.networkEndTime,
   };
 }
 
@@ -83,6 +93,9 @@ export const KOLOM_CSV = [
   'metodeThrottling', 'cpuSlowdown', 'requestLatencyMs', 'downloadKbps', 'uploadKbps', 'runtimeError',
   'cacheControl', 'xVercelCache', 'xVercelId', 'probeSebelum', 'probeSesudah', 'instansSebelum', 'instansSesudah',
   'seed', 'alasanEksklusi', 'pasanganValid', 'berkasLhr',
+  // Kolom tambahan revisi pascasidang (17 Desember 2026); kolom sebelumnya tidak berubah.
+  'elemenDom', 'byteDokumen', 'dokumenSelesai',
+  'durasiDataSebelum', 'durasiDataSesudah', 'sumberData', 'instansApiSebelum', 'instansApiSesudah',
 ];
 
 function selCsv(nilai) {
