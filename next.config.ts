@@ -13,6 +13,10 @@ const nextConfig: NextConfig = {
   // Snapshot dibaca dengan fs saat request (SSR), jadi berkasnya harus ikut ke bundel fungsi.
   outputFileTracingIncludes: {
     '/ssr/[slug]': ['./data/snapshot.json'],
+    // Varian revisi pascasidang: SSR varian dan kedua API juga membaca snapshot saat request.
+    '/ssr-v/[varian]/[slug]': ['./data/snapshot.json'],
+    '/api/produk/[slug]': ['./data/snapshot.json'],
+    '/api/jauh/produk/[slug]': ['./data/snapshot.json'],
   },
 };
 
