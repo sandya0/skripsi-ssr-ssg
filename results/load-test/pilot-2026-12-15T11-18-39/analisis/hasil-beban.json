@@ -1,0 +1,256 @@
+{
+  "idRun": "pilot-2026-12-15T11-18-39",
+  "mulai": "2026-12-15T11:18:39.608Z",
+  "selesai": "2026-12-15T11:19:14.544Z",
+  "total_request": 400,
+  "berhasil": 400,
+  "ringkasan": [
+    {
+      "konkurensi": 1,
+      "strategi": "SSR",
+      "n": 100,
+      "berhasil_persen": 100.0,
+      "throughput_rps_rerata": 15.2,
+      "throughput_rps_per_ronde": [
+        15.2
+      ],
+      "p50": 62.4,
+      "p50_ci95": [
+        60.521,
+        63.44799999999999
+      ],
+      "p95": 82.0,
+      "p95_ci95": [
+        74.3894,
+        84.09454999999996
+      ],
+      "p99": 96.8,
+      "p99_ci95": [
+        81.9886,
+        113.98
+      ],
+      "p95_per_ronde": [
+        82.0
+      ],
+      "cache": [
+        "MISS"
+      ],
+      "instans_unik_per_ronde": [
+        1
+      ]
+    },
+    {
+      "konkurensi": 1,
+      "strategi": "SSG",
+      "n": 100,
+      "berhasil_persen": 100.0,
+      "throughput_rps_rerata": 18.6,
+      "throughput_rps_per_ronde": [
+        18.6
+      ],
+      "p50": 37.1,
+      "p50_ci95": [
+        35.468,
+        38.982
+      ],
+      "p95": 80.5,
+      "p95_ci95": [
+        55.09159999999998,
+        141.95159999999953
+      ],
+      "p99": 308.0,
+      "p99_ci95": [
+        80.84431000000022,
+        794.493
+      ],
+      "p95_per_ronde": [
+        80.5
+      ],
+      "cache": [
+        "HIT"
+      ],
+      "instans_unik_per_ronde": [
+        1
+      ]
+    },
+    {
+      "konkurensi": 10,
+      "strategi": "SSR",
+      "n": 100,
+      "berhasil_persen": 100.0,
+      "throughput_rps_rerata": 96.3,
+      "throughput_rps_per_ronde": [
+        96.3
+      ],
+      "p50": 72.8,
+      "p50_ci95": [
+        69.876,
+        77.453
+      ],
+      "p95": 354.4,
+      "p95_ci95": [
+        112.74564999999998,
+        397.68584999999956
+      ],
+      "p99": 543.6,
+      "p99_ci95": [
+        353.91710900000015,
+        574.596
+      ],
+      "p95_per_ronde": [
+        354.4
+      ],
+      "cache": [
+        "MISS"
+      ],
+      "instans_unik_per_ronde": [
+        8
+      ]
+    },
+    {
+      "konkurensi": 10,
+      "strategi": "SSG",
+      "n": 100,
+      "berhasil_persen": 100.0,
+      "throughput_rps_rerata": 198.1,
+      "throughput_rps_per_ronde": [
+        198.1
+      ],
+      "p50": 40.9,
+      "p50_ci95": [
+        38.987,
+        42.501
+      ],
+      "p95": 79.7,
+      "p95_ci95": [
+        58.689,
+        89.09824999999998
+      ],
+      "p99": 98.7,
+      "p99_ci95": [
+        79.39222000000005,
+        109.977
+      ],
+      "p95_per_ronde": [
+        79.7
+      ],
+      "cache": [
+        "HIT"
+      ],
+      "instans_unik_per_ronde": [
+        1
+      ]
+    }
+  ],
+  "uji_per_tingkat": [
+    {
+      "konkurensi": 1,
+      "mann_whitney_p": 1.8399262514367837e-24,
+      "cliffs_delta": 0.836,
+      "hodges_lehmann_ms": 24.26,
+      "rasio_SSR_per_SSG": {
+        "p50": {
+          "per_ronde": [
+            1.683
+          ],
+          "rerata": 1.683,
+          "SSR_lebih_buruk_di_semua_ronde": true
+        },
+        "p95": {
+          "per_ronde": [
+            1.018
+          ],
+          "rerata": 1.018,
+          "SSR_lebih_buruk_di_semua_ronde": true
+        },
+        "p99": {
+          "per_ronde": [
+            0.314
+          ],
+          "rerata": 0.314,
+          "SSR_lebih_buruk_di_semua_ronde": false
+        },
+        "throughputRps": {
+          "per_ronde": [
+            0.821
+          ],
+          "rerata": 0.821,
+          "SSR_lebih_buruk_di_semua_ronde": true
+        }
+      },
+      "p_holm": 1.8399262514367837e-24
+    },
+    {
+      "konkurensi": 10,
+      "mann_whitney_p": 1.0918181432523232e-26,
+      "cliffs_delta": 0.875,
+      "hodges_lehmann_ms": 31.91,
+      "rasio_SSR_per_SSG": {
+        "p50": {
+          "per_ronde": [
+            1.78
+          ],
+          "rerata": 1.78,
+          "SSR_lebih_buruk_di_semua_ronde": true
+        },
+        "p95": {
+          "per_ronde": [
+            4.449
+          ],
+          "rerata": 4.449,
+          "SSR_lebih_buruk_di_semua_ronde": true
+        },
+        "p99": {
+          "per_ronde": [
+            5.507
+          ],
+          "rerata": 5.507,
+          "SSR_lebih_buruk_di_semua_ronde": true
+        },
+        "throughputRps": {
+          "per_ronde": [
+            0.486
+          ],
+          "rerata": 0.486,
+          "SSR_lebih_buruk_di_semua_ronde": true
+        }
+      },
+      "p_holm": 2.1836362865046464e-26
+    }
+  ],
+  "regresi_p95": {
+    "SSR": {
+      "kemiringan_ms_per_pengguna": 30.26973333333332,
+      "galat_baku": 0.0,
+      "intersep": 51.7172166666667,
+      "r2": 0.9999999999999996,
+      "p": 0.0,
+      "spearman_rho": 0.9999999999999999
+    },
+    "SSG": {
+      "kemiringan_ms_per_pengguna": -0.09958333333333276,
+      "galat_baku": 0.0,
+      "intersep": 80.64888333333332,
+      "r2": 1.0,
+      "p": 0.0,
+      "spearman_rho": -0.9999999999999999
+    },
+    "beda_kemiringan": {
+      "z": Infinity,
+      "p": 0.0
+    }
+  },
+  "cold_start": {
+    "jumlah_instans_SSR_unik": 8,
+    "ttfb_request_pertama_instans_median": 377.193,
+    "ttfb_request_lain_median": 66.15549999999999,
+    "ttfb_request_pertama_instans_p95": 563.6220999999999,
+    "mann_whitney_p": 1.7375997140139158e-08
+  },
+  "bukti_render_SSR_per_request": {
+    "proporsi_renderedAt_unik": 0.985
+  },
+  "bukti_SSG_statis": {
+    "renderedAt_unik_SSG": 1
+  }
+}

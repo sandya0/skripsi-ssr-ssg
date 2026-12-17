@@ -1,0 +1,173 @@
+{
+  "n_pasangan": 39,
+  "bentuk_distribusi_dan_uji": {
+    "ttfb": {
+      "skewness": 3.8445278735882753,
+      "uji_skewness_p": 9.174273826171735e-10,
+      "shapiro_p": 9.487334818898247e-10,
+      "p_uji_t": 0.9652407414738463,
+      "p_wilcoxon": 0.21459169955660806,
+      "p_uji_tanda": 0.417692190836533,
+      "median": -3.0,
+      "median_bca95": [
+        -6.0,
+        3.0
+      ]
+    },
+    "fcp": {
+      "skewness": 2.057762143096851,
+      "uji_skewness_p": 1.3867200560291673e-05,
+      "shapiro_p": 1.544157183225559e-05,
+      "p_uji_t": 0.009651326428226843,
+      "p_wilcoxon": 0.00010459158875164576,
+      "p_uji_tanda": 0.0002940768754342571,
+      "median": -25.0,
+      "median_bca95": [
+        -40.0,
+        -16.0
+      ]
+    },
+    "lcp": {
+      "skewness": 0.45445992965362875,
+      "uji_skewness_p": 0.19966793611290912,
+      "shapiro_p": 9.975490170524858e-05,
+      "p_uji_t": 0.0029814732641177846,
+      "p_wilcoxon": 3.7841971789021045e-05,
+      "p_uji_tanda": 0.0002940768754342571,
+      "median": -23.0,
+      "median_bca95": [
+        -39.0,
+        -13.0
+      ]
+    }
+  },
+  "sensitivitas_delta": {
+    "ttfb": {
+      "p_tost_wilcoxon": {
+        "100": 1.0437361197546124e-08,
+        "75": 1.3795215636491776e-08,
+        "50": 1.3795215636491776e-08,
+        "25": 1.3789332637120061e-05
+      },
+      "p_tost_uji_tanda": {
+        "100": 7.275957614183426e-11,
+        "75": 7.275957614183426e-11,
+        "50": 1.420630724169314e-09,
+        "25": 3.0192677513696253e-07
+      },
+      "batas_terkecil_wilcoxon": 6.5,
+      "batas_terkecil_uji_tanda": 6.0,
+      "batas_sisi_atas_wilcoxon": 1.5,
+      "batas_sisi_bawah_wilcoxon": 6.5
+    },
+    "fcp": {
+      "p_tost_wilcoxon": {
+        "100": 3.765308065339923e-10,
+        "75": 2.361412043683231e-08,
+        "50": 0.0013377140989001717,
+        "25": 0.5718442696406116
+      },
+      "p_tost_uji_tanda": {
+        "100": 7.275957614183426e-11,
+        "75": 7.14963061909657e-06,
+        "50": 0.0008290262630907819,
+        "25": 0.5
+      },
+      "batas_terkecil_wilcoxon": 38.0,
+      "batas_terkecil_uji_tanda": 34.0,
+      "batas_sisi_atas_wilcoxon": 0.0,
+      "batas_sisi_bawah_wilcoxon": 38.0
+    },
+    "lcp": {
+      "p_tost_wilcoxon": {
+        "100": 6.430548637581524e-05,
+        "75": 0.004237837688119364,
+        "50": 0.17151293487040675,
+        "25": 0.810181560136698
+      },
+      "p_tost_uji_tanda": {
+        "100": 0.00014703843771712855,
+        "75": 0.0025488216488156468,
+        "50": 0.011851351235236507,
+        "25": 0.3746293123804209
+      },
+      "batas_terkecil_wilcoxon": 59.0,
+      "batas_terkecil_uji_tanda": 39.0,
+      "batas_sisi_atas_wilcoxon": 0.0,
+      "batas_sisi_bawah_wilcoxon": 59.0
+    }
+  },
+  "pemuatan_aset": {
+    "css_diminta_sebelum_gambar": {
+      "SSG": "0/39",
+      "SSR": "39/39"
+    },
+    "median_selisih_ms": {
+      "dokumen_selesai": 0.33900000154972076,
+      "css_mulai": -22.12799999990966,
+      "css_selesai": -25.930000000051223,
+      "gambar_mulai": 2.877999998629093,
+      "gambar_selesai": -22.169999999925494
+    },
+    "p_wilcoxon": {
+      "css_selesai": 7.890776032581925e-08,
+      "gambar_selesai": 1.5941524907248095e-05
+    },
+    "spearman_fcp_vs_css_selesai": {
+      "rho": 0.7810855237661097,
+      "p": 4.447258501048483e-09
+    },
+    "spearman_lcp_vs_gambar_selesai": {
+      "rho": 0.9967599035459662,
+      "p": 4.145645191929227e-42
+    },
+    "median_per_kondisi": {
+      "SSG": {
+        "dokSelesai": 674.1,
+        "cssMulai": 713.6,
+        "cssSelesai": 1303.7,
+        "imgMulai": 708.7,
+        "imgSelesai": 1795.5
+      },
+      "SSR": {
+        "dokSelesai": 672.8,
+        "cssMulai": 688.7,
+        "cssSelesai": 1274.0,
+        "imgMulai": 709.3,
+        "imgSelesai": 1761.5
+      }
+    }
+  },
+  "waktu_respons_server": {
+    "median_per_kondisi": {
+      "SSG": 30.0,
+      "SSR": 29.0
+    },
+    "median_selisih": -1.0,
+    "p_wilcoxon": 0.4168027053078557,
+    "tost_100_p": 1.8189894035458565e-12,
+    "batas_terkecil_wilcoxon": 2.0,
+    "ttfb_tanpa_respons_server_median": {
+      "SSG": 84.0,
+      "SSR": 81.0
+    }
+  },
+  "payload": {
+    "median_per_kondisi": {
+      "SSG": {
+        "dokByteHtml": 18333.0,
+        "dokByteTransfer": 4392.0,
+        "jumlahRequest": 11.0,
+        "totalByte": 173956.0
+      },
+      "SSR": {
+        "dokByteHtml": 18209.0,
+        "dokByteTransfer": 4404.0,
+        "jumlahRequest": 11.0,
+        "totalByte": 173965.0
+      }
+    },
+    "median_selisih_html_byte": -124.0,
+    "median_selisih_transfer_byte": 11.0
+  }
+}

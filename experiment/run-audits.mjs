@@ -23,8 +23,19 @@ const { values: argumen } = parseArgs({
     mode: { type: 'string', default: 'pilot' }, // pilot | main | smoke
     pairs: { type: 'string', default: '12' }, // jumlah pasangan VALID yang ditargetkan
     seed: { type: 'string', default: '20261102' },
+    // koin: lempar koin per blok dengan seed s+b (pengumpulan pertama, main-1..3).
+    // seimbang: setiap dua blok berurutan berisi satu SSR>SSG dan satu SSG>SSR dengan
+    // urutan acak dari satu aliran acak per sesi (seed s), dipakai pada variasi jaringan (seed 601-603).
+    order: { type: 'string', default: 'koin' },
     session: { type: 'string' },
     throttling: { type: 'string', default: 'devtools' }, // devtools | simulate
+    // Profil jaringan (revisi pascasidang): hanya jaringan yang diubah; CPU 4x dan emulasi
+    // mobile tetap. Nilai mengikuti preset Lighthouse dengan faktor penyesuaian DevTools
+    // (RTT x 3,75; throughput x 0,9). bawaan = mobileSlow4G, sama dengan data utama.
+    profil: { type: 'string', default: 'bawaan' }, // bawaan | cepat | lambat
+    // Chrome yang dipakai. Kosong = Chrome terpasang. Untuk menyamakan versi dengan data
+    // utama (Chrome 156), gunakan Chrome for Testing 156.0.8078.80.
+    'chrome-path': { type: 'string', default: '' },
     warmup: { type: 'string', default: '3' },
     'pause-ms': { type: 'string', default: '10000' },
     'max-exclusion': { type: 'string', default: '0.10' },
@@ -43,6 +54,35 @@ const SEED = Number(argumen.seed);
 const PEMANASAN = Number(argumen.warmup);
 const JEDA_MS = Number(argumen['pause-ms']);
 const MAKS_EKSKLUSI = Number(argumen['max-exclusion']);
+if (!['koin', 'seimbang'].includes(argumen.order)) {
+  console.error('--order harus koin atau seimbang');
+  process.exit(1);
+}
+const PROFIL_JARINGAN = {
+  bawaan: null, // mobileSlow4G bawaan Lighthouse: RTT 150 ms, 1.638,4 Kbps
+  cepat: { rttMs: 40, throughputKbps: 10240, requestLatencyMs: 150, downloadThroughputKbps: 9216,
+    uploadThroughputKbps: 9216, cpuSlowdownMultiplier: 4 }, // desktopDense4G, CPU tetap 4x
+  lambat: { rttMs: 300, throughputKbps: 700, requestLatencyMs: 1125, downloadThroughputKbps: 630,
+    uploadThroughputKbps: 630, cpuSlowdownMultiplier: 4 }, // mobileRegular3G
+};
+if (!(argumen.profil in PROFIL_JARINGAN)) {
+  console.error('--profil harus bawaan, cepat, atau lambat');
+  process.exit(1);
+}
+const acakSesi = mulberry32(SEED);
+let urutanGenap = null;
+function tentukanUrutan(nomorBlok) {
+  if (argumen.order === 'koin') {
+    const acak = mulberry32(SEED + nomorBlok);
+    return acak() < 0.5 ? ['SSR', 'SSG'] : ['SSG', 'SSR'];
+  }
+  if (nomorBlok % 2 === 1) {
+    const pertama = acakSesi() < 0.5 ? ['SSR', 'SSG'] : ['SSG', 'SSR'];
+    urutanGenap = [pertama[1], pertama[0]];
+    return pertama;
+  }
+  return urutanGenap;
+}
 const MAKS_BLOK = Math.ceil(TARGET_PASANGAN * 1.5) + 2;
 const URL_KONDISI = {
   SSR: `${BASE}/ssr/${argumen.slug}`,
@@ -89,7 +129,10 @@ async function audit(url) {
   // melalui DevTools Protocol ("Target.createTarget: Failed to open a new tab"), baik
   // headless maupun tidak. chrome-launcher membuat profil sementara baru yang kosong
   // untuk setiap audit (tanpa riwayat, cookie, cache, maupun ekstensi), lalu menghapusnya.
-  const chrome = await ChromeLauncher.launch({ chromeFlags: ['--headless=new', '--no-first-run'] });
+  const chrome = await ChromeLauncher.launch({
+    chromeFlags: ['--headless=new', '--no-first-run'],
+    ...(argumen['chrome-path'] ? { chromePath: argumen['chrome-path'] } : {}),
+  });
   try {
     const hasil = await lighthouse(url, {
       port: chrome.port,
@@ -97,6 +140,7 @@ async function audit(url) {
       logLevel: 'error',
       onlyCategories: ['performance'],
       throttlingMethod: argumen.throttling,
+      ...(PROFIL_JARINGAN[argumen.profil] ? { throttling: PROFIL_JARINGAN[argumen.profil] } : {}),
     });
     return hasil.lhr;
   } finally {
@@ -118,8 +162,7 @@ let blok = 0;
 
 while (pasanganValid < TARGET_PASANGAN && blok < MAKS_BLOK) {
   blok += 1;
-  const acak = mulberry32(SEED + blok);
-  const urutan = acak() < 0.5 ? ['SSR', 'SSG'] : ['SSG', 'SSR'];
+  const urutan = tentukanUrutan(blok);
 
   await pemanasan();
   const sebelum = { SSR: await ambilProbe(URL_KONDISI.SSR), SSG: await ambilProbe(URL_KONDISI.SSG) };

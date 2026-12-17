@@ -1,0 +1,21 @@
+{
+  "waktu": "2026-12-16T07:21:21.384Z",
+  "BASE": "https://skripsi-ssr-ssrg.vercel.app",
+  "N": 30,
+  "SEED": 702,
+  "KONDISI": [
+    "h2-hangat"
+  ],
+  "header": {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "accept-encoding": "gzip, deflate, br, zstd",
+    "accept-language": "en-US,en;q=0.9",
+    "sec-fetch-dest": "document",
+    "sec-fetch-mode": "navigate",
+    "sec-fetch-site": "none",
+    "sec-fetch-user": "?1",
+    "upgrade-insecure-requests": "1",
+    "user-agent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36 skripsi-cek-http2/1.0"
+  },
+  "node": "v22.23.4"
+}

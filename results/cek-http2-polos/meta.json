@@ -1,0 +1,14 @@
+{
+  "waktu": "2026-12-16T07:21:43.661Z",
+  "BASE": "https://skripsi-ssr-ssrg.vercel.app",
+  "N": 30,
+  "SEED": 703,
+  "KONDISI": [
+    "h2-hangat"
+  ],
+  "header": {
+    "accept-encoding": "br, gzip",
+    "user-agent": "skripsi-cek-http2/1.0 (penelitian SSR vs SSG)"
+  },
+  "node": "v22.23.4"
+}

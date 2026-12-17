@@ -1,0 +1,316 @@
+{
+  "cepat": {
+    "pasangan_valid": 13,
+    "blok_dijalankan": 14,
+    "ssr_lebih_dahulu": 7,
+    "versi_chrome": [
+      "156.0.0.0"
+    ],
+    "throttling": [
+      {
+        "requestLatencyMs": 150,
+        "downloadKbps": 9216,
+        "uploadKbps": 9216,
+        "cpuSlowdown": 4
+      }
+    ],
+    "waktu": [
+      "2026-12-16T06:30:56.257Z",
+      "2026-12-16T06:46:15.157Z"
+    ],
+    "median_per_kondisi": {
+      "ttfb": {
+        "SSR": 210.0,
+        "SSG": 240.0
+      },
+      "fcp": {
+        "SSR": 954.0,
+        "SSG": 977.0
+      },
+      "lcp": {
+        "SSR": 1131.0,
+        "SSG": 982.0
+      }
+    },
+    "ttfb": {
+      "n": 13,
+      "hodges_lehmann": -45.5,
+      "ci95": [
+        -117.5,
+        28.5
+      ],
+      "median": -30.0,
+      "p_wilcoxon": 0.243896484375,
+      "uji_tanda": "8/13",
+      "p_uji_tanda": 0.5810546875,
+      "p_tost_100": 0.0732421875
+    },
+    "fcp": {
+      "n": 13,
+      "hodges_lehmann": -4.0,
+      "ci95": [
+        -102.0,
+        76.5
+      ],
+      "median": -31.0,
+      "p_wilcoxon": 0.946044921875,
+      "uji_tanda": "7/13",
+      "p_uji_tanda": 1.0,
+      "p_tost_100": 0.0286865234375
+    },
+    "lcp": {
+      "n": 13,
+      "hodges_lehmann": 152.5,
+      "ci95": [
+        93.0,
+        227.5
+      ],
+      "median": 152.0,
+      "p_wilcoxon": 0.01708984375,
+      "uji_tanda": "1/13",
+      "p_uji_tanda": 0.00341796875,
+      "p_tost_100": 0.9267578125
+    },
+    "css_sebelum_gambar": {
+      "SSG": "0/13",
+      "SSR": "13/13"
+    },
+    "server_response_time": {
+      "median_SSR": 29.0,
+      "median_SSG": 31.0,
+      "n": 13,
+      "hodges_lehmann": -2.0,
+      "ci95": [
+        -5.0,
+        2.5
+      ],
+      "median": -2.0,
+      "p_wilcoxon": 0.167724609375,
+      "uji_tanda": "9/13",
+      "p_uji_tanda": 0.266845703125,
+      "p_tost_100": 0.0001220703125
+    },
+    "lcp_setelah_fcp_100ms": {
+      "SSG": "0/13",
+      "SSR": "10/13"
+    },
+    "median_lcp_render_delay": {
+      "SSG": 311.0,
+      "SSR": 489.0
+    }
+  },
+  "bawaan": {
+    "pasangan_valid": 13,
+    "blok_dijalankan": 13,
+    "ssr_lebih_dahulu": 6,
+    "versi_chrome": [
+      "156.0.0.0"
+    ],
+    "throttling": [
+      {
+        "requestLatencyMs": 562.5,
+        "downloadKbps": 1474.5600000000002,
+        "uploadKbps": 675,
+        "cpuSlowdown": 4
+      }
+    ],
+    "waktu": [
+      "2026-12-16T06:46:56.214Z",
+      "2026-12-16T07:01:47.240Z"
+    ],
+    "median_per_kondisi": {
+      "ttfb": {
+        "SSR": 290.0,
+        "SSG": 212.0
+      },
+      "fcp": {
+        "SSR": 1817.0,
+        "SSG": 1780.0
+      },
+      "lcp": {
+        "SSR": 2038.0,
+        "SSG": 2005.0
+      }
+    },
+    "ttfb": {
+      "n": 13,
+      "hodges_lehmann": 25.0,
+      "ci95": [
+        -76.0,
+        113.0
+      ],
+      "median": 10.0,
+      "p_wilcoxon": 0.541748046875,
+      "uji_tanda": "6/13",
+      "p_uji_tanda": 1.0,
+      "p_tost_100": 0.054931640625
+    },
+    "fcp": {
+      "n": 13,
+      "hodges_lehmann": 16.5,
+      "ci95": [
+        -93.0,
+        127.0
+      ],
+      "median": -10.0,
+      "p_wilcoxon": 0.892578125,
+      "uji_tanda": "7/13",
+      "p_uji_tanda": 1.0,
+      "p_tost_100": 0.054931640625
+    },
+    "lcp": {
+      "n": 13,
+      "hodges_lehmann": 17.0,
+      "ci95": [
+        -77.0,
+        161.0
+      ],
+      "median": 17.0,
+      "p_wilcoxon": 0.684814453125,
+      "uji_tanda": "6/13",
+      "p_uji_tanda": 1.0,
+      "p_tost_100": 0.07896965525006516
+    },
+    "css_sebelum_gambar": {
+      "SSG": "0/13",
+      "SSR": "13/13"
+    },
+    "server_response_time": {
+      "median_SSR": 32.0,
+      "median_SSG": 34.0,
+      "n": 13,
+      "hodges_lehmann": -0.5,
+      "ci95": [
+        -4.5,
+        1.5
+      ],
+      "median": 0.0,
+      "p_wilcoxon": 0.5029254634856152,
+      "uji_tanda": "6/12",
+      "p_uji_tanda": 1.0,
+      "p_tost_100": 0.0001220703125
+    },
+    "lcp_setelah_fcp_100ms": {
+      "SSG": "12/13",
+      "SSR": "12/13"
+    },
+    "median_lcp_render_delay": {
+      "SSG": 87.0,
+      "SSR": 91.0
+    }
+  },
+  "lambat": {
+    "pasangan_valid": 13,
+    "blok_dijalankan": 13,
+    "ssr_lebih_dahulu": 7,
+    "versi_chrome": [
+      "156.0.0.0"
+    ],
+    "throttling": [
+      {
+        "requestLatencyMs": 1125,
+        "downloadKbps": 630,
+        "uploadKbps": 630,
+        "cpuSlowdown": 4
+      }
+    ],
+    "waktu": [
+      "2026-12-16T07:02:30.206Z",
+      "2026-12-16T07:18:43.409Z"
+    ],
+    "median_per_kondisi": {
+      "ttfb": {
+        "SSR": 254.0,
+        "SSG": 214.0
+      },
+      "fcp": {
+        "SSR": 2922.0,
+        "SSG": 2947.0
+      },
+      "lcp": {
+        "SSR": 3758.0,
+        "SSG": 3722.0
+      }
+    },
+    "ttfb": {
+      "n": 13,
+      "hodges_lehmann": 28.5,
+      "ci95": [
+        -24.0,
+        82.0
+      ],
+      "median": 29.0,
+      "p_wilcoxon": 0.2734375,
+      "uji_tanda": "5/13",
+      "p_uji_tanda": 0.5810546875,
+      "p_tost_100": 0.0040283203125
+    },
+    "fcp": {
+      "n": 13,
+      "hodges_lehmann": -31.0,
+      "ci95": [
+        -81.0,
+        12.5
+      ],
+      "median": -25.0,
+      "p_wilcoxon": 0.13609738111439368,
+      "uji_tanda": "9/12",
+      "p_uji_tanda": 0.14599609375,
+      "p_tost_100": 0.0052490234375
+    },
+    "lcp": {
+      "n": 13,
+      "hodges_lehmann": 24.0,
+      "ci95": [
+        -39.0,
+        95.5
+      ],
+      "median": 20.0,
+      "p_wilcoxon": 0.541748046875,
+      "uji_tanda": "5/13",
+      "p_uji_tanda": 0.5810546875,
+      "p_tost_100": 0.02392578125
+    },
+    "css_sebelum_gambar": {
+      "SSG": "0/13",
+      "SSR": "13/13"
+    },
+    "server_response_time": {
+      "median_SSR": 34.0,
+      "median_SSG": 31.0,
+      "n": 13,
+      "hodges_lehmann": 1.0,
+      "ci95": [
+        -2.0,
+        4.0
+      ],
+      "median": 0.0,
+      "p_wilcoxon": 0.44220605952618686,
+      "uji_tanda": "4/10",
+      "p_uji_tanda": 0.75390625,
+      "p_tost_100": 0.0001220703125
+    },
+    "lcp_setelah_fcp_100ms": {
+      "SSG": "13/13",
+      "SSR": "13/13"
+    },
+    "median_lcp_render_delay": {
+      "SSG": 11.0,
+      "SSR": 13.0
+    }
+  },
+  "antarprofil_kruskal_wallis": {
+    "ttfb": {
+      "kruskal_h": 3.361331319015064,
+      "p": 0.18624995571253722
+    },
+    "fcp": {
+      "kruskal_h": 0.8578659647702067,
+      "p": 0.6512035698287322
+    },
+    "lcp": {
+      "kruskal_h": 7.20072881870635,
+      "p": 0.02731376724126447
+    }
+  }
+}

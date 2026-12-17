@@ -26,12 +26,18 @@ Setiap bagian dirujuk dari Bab 3 laporan.
 | `results/analisis/` | Keluaran analisis konfirmatori (`hasil-analisis.json`), eksploratori (`laporan-bab4.json`), dan gambar Bab 4 | Bab 4 |
 | `results/equivalence/`, `results/equivalence-akhir/` | Pemeriksaan kesetaraan pada deployment (pilot dan akhir pengumpulan data) | Verifikasi Kesetaraan Konten |
 | `results/build/next-build.log` | Keluaran `next build` yang menunjukkan status route | Verifikasi Kondisi Rendering |
+| `analysis/hitung_ulang_metrik.py`, `results/analisis/hitung-ulang-metrik.*` | Hitung ulang TTFB, FCP, dan LCP dari stempel waktu mentah Chrome pada 78 laporan data utama; hasilnya sama dengan nilai Lighthouse setelah dibulatkan | Variabel dan Faktor Kontrol |
+| `analysis/statistik_tambahan.py`, `analysis/analisis_revisi.py`, `analysis/uji_normalitas.py` | Revisi pascasidang pada data utama yang sama: TOST, bootstrap BCa, uji tanda, p75, Spearman, sensitivitas Δ, waktu respons server, payload, urutan aset, dan pemeriksaan transformasi normalitas | Analisis Tambahan; Bab 4 |
+| `experiment/load-test.mjs`, `analysis/analisis_beban.py`, `results/load-test/` | Uji beban 1-100 pengguna bersamaan (seed 401) | Rancangan Uji Beban; Hasil Uji Beban |
+| `experiment/cold-start.mjs`, `analysis/analisis_coldstart.py`, `results/cold-start/` | Uji cold start setelah jeda 1-30 menit (seed 501) | Rancangan Uji Cold Start; Hasil Uji Cold Start |
+| `experiment/jalankan-jaringan.sh`, `analysis/analisis_jaringan.py`, `results/jaringan-*/` | Audit berpasangan pada tiga profil jaringan (seed 601-603) | Rancangan Variasi Kondisi Jaringan |
+| `experiment/cek-*.mjs`, `results/cek-*/` | Pemeriksaan waktu tiba dokumen dan respons 103 Early Hints (seed 701-706) | Pemeriksaan Waktu Tiba Dokumen |
 
 ## Prasyarat
 
 - Node.js 22.x (>= 22.19 untuk Lighthouse 13), npm
 - Google Chrome
-- Python 3 dengan `numpy`, `pandas`, `scipy`, `matplotlib`, `Pillow`
+- Python 3.12 dengan paket pada `requirements.txt` (versi yang dipakai pada skripsi): `pip install -r requirements.txt`
 
 ```bash
 npm install
@@ -135,10 +141,14 @@ LCP -33,5 ms [-71,5; -14,5], p_adj = 0,0001. Ketiganya dapat diabaikan secara pr
 
 - **TTFB pada throttling `devtools`.** Latensi tiruan (`requestLatencyMs` 562,5 ms pada preset
   mobile) diterapkan Chrome 156 setelah header respons diterima (perilaku ini dapat berbeda pada
-  versi Chrome lain), sehingga `timeToFirstByte` berisi
-  TTFB nyata (jaringan sebenarnya + waktu server), sedangkan FCP dan LCP terkena throttling.
-  Nilai TTFB absolut karena itu tidak dibandingkan dengan ambang Core Web Vitals; selisih
-  SSR-SSG tetap bermakna.
+  versi Chrome lain), sehingga `timeToFirstByte` tidak memuat latensi tiruan, sedangkan FCP dan
+  LCP terkena throttling. Nilai TTFB absolut karena itu tidak dibandingkan dengan ambang Core Web
+  Vitals.
+- **Koreksi 16 Desember 2026 (103 Early Hints).** Melalui HTTP/2, edge Vercel mengirim respons sela
+  103 sekitar 30 ms setelah request, sebelum dokumen tersedia. Lighthouse 13.6.0 menghitung TTFB dan
+  `server-response-time` dari `receiveHeadersStart`, yang pada Chrome 156 sama dengan waktu tiba
+  respons 103. Karena itu kedua nilai tersebut **tidak** memuat waktu kerja server SSR. Waktu tiba
+  dokumen 200 diukur terpisah dengan `experiment/cek-*.mjs`: SSR lebih lambat 20-40 ms.
 - **Perbedaan bawaan dokumen.** DOM yang tampil identik dan screenshot identik per piksel, tetapi
   dokumen SSR membawa payload RSC dalam 11 tag `<script>` dan SSG dalam 13 tag (selisih 124 byte
   sebelum kompresi). Byte transfer dokumen SSR lebih besar (5.166 vs 4.303 byte secara lokal)
@@ -150,3 +160,42 @@ LCP -33,5 ms [-71,5; -14,5], p_adj = 0,0001. Ketiganya dapat diabaikan secara pr
   sementara baru yang kosong untuk setiap audit (bawaan chrome-launcher, dengan ekstensi, sinkronisasi,
   dan jaringan latar dinonaktifkan), yang memberikan keadaan bersih setara atau lebih ketat.
 - Data uji coba lokal (`results/smoke-*`) bukan data penelitian dan tidak disertakan di Git.
+
+## Revisi pascasidang (15-17 Desember 2026)
+
+Semua pengujian di bawah memakai URL deployment yang sama. Skrip `experiment/` mengirim request ke
+situs live; skrip `analysis/` hanya membaca berkas di `results/` sehingga dapat dijalankan tanpa
+internet.
+
+```bash
+# Pengujian (mengirim request ke situs; jangan dijalankan bersamaan)
+node experiment/load-test.mjs --levels 1,10,25,50,100 --n 600 --rounds 3 --seed 401
+node experiment/cold-start.mjs --gaps 1,5,10,15,30 --reps 3 --seed 501
+#   dilanjutkan setelah terhenti pada probe 9 (jadwal dan urutan sama, seed sama):
+node experiment/cold-start.mjs --gaps 1,5,10,15,30 --reps 3 --seed 501 --mulai 10 \
+     --lanjutan coldstart-2026-12-15T11-30-58
+CHROME_PATH=<chrome.exe Chrome for Testing 156> bash experiment/jalankan-jaringan.sh
+node experiment/cek-http2.mjs --n 30 --seed 701
+node experiment/cek-http2.mjs --n 30 --seed 702 --kondisi h2-hangat --header chrome --out cek-http2-header
+node experiment/cek-http2.mjs --n 30 --seed 703 --kondisi h2-hangat --out cek-http2-polos
+node experiment/cek-lighthouse-provided.mjs --n 15 --seed 704 --chrome-path <chrome.exe>
+node experiment/cek-early-hints.mjs --n 20 --seed 705 --chrome-path <chrome.exe>
+node experiment/cek-cdp-timing.mjs --n 10 --seed 706 --chrome-path <chrome.exe>
+node experiment/cek-103.mjs            # menampilkan isi respons sela 103 melalui HTTP/1.1 dan HTTP/2
+
+# Analisis (dapat diulang tanpa internet; hasilnya identik dengan berkas di results/)
+pip install -r requirements.txt
+python analysis/hitung_ulang_metrik.py
+python analysis/statistik_tambahan.py
+python analysis/analisis_revisi.py
+python analysis/uji_normalitas.py
+python analysis/analisis_beban.py results/load-test/utama-2026-12-15T11-19-22
+python analysis/analisis_coldstart.py results/cold-start/coldstart-2026-12-15T11-30-58 \
+       results/cold-start/coldstart-2026-12-16T04-54-04
+python analysis/analisis_jaringan.py results/jaringan-cepat results/jaringan-bawaan results/jaringan-lambat
+```
+
+Hasil gabungan 15 probe cold start disimpan pada
+`results/cold-start/coldstart-2026-12-16T04-54-04/analisis/`. Folder `results/load-test/pilot-*`
+berisi uji coba alat sebelum uji beban utama. Keaslian berkas dapat diperiksa dengan
+`sha256sum <berkas>` (atau `Get-FileHash <berkas>` di PowerShell) terhadap hash pada lampiran skripsi.

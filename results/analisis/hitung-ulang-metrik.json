@@ -1,0 +1,17 @@
+{
+  "jumlah_laporan": 78,
+  "metrik": {
+    "ttfb": {
+      "sama_setelah_pembulatan": 78,
+      "selisih_mutlak_maks_ms": 0.494
+    },
+    "fcp": {
+      "sama_setelah_pembulatan": 78,
+      "selisih_mutlak_maks_ms": 0.493
+    },
+    "lcp": {
+      "sama_setelah_pembulatan": 78,
+      "selisih_mutlak_maks_ms": 0.48
+    }
+  }
+}

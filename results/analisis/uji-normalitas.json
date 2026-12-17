@@ -1,0 +1,104 @@
+{
+  "ttfb": {
+    "asli": {
+      "n": 39,
+      "shapiro_W": 0.550236110063069,
+      "shapiro_p": 9.487334818898247e-10,
+      "skewness": 3.8445278735882753,
+      "normal_pada_0_05": false
+    },
+    "log_rasio": {
+      "n": 39,
+      "shapiro_W": 0.7468139889784369,
+      "shapiro_p": 7.973303966362474e-07,
+      "skewness": 2.2100150762241624,
+      "normal_pada_0_05": false
+    },
+    "yeo_johnson": {
+      "n": 39,
+      "shapiro_W": 0.7352888814137839,
+      "shapiro_p": 4.977466723817853e-07,
+      "skewness": -0.06304502861171343,
+      "normal_pada_0_05": false,
+      "lambda": 0.868656137519044
+    },
+    "tanpa_ekstrem_3iqr": {
+      "n": 36,
+      "shapiro_W": 0.9422661798522454,
+      "shapiro_p": 0.059778150597003823,
+      "skewness": -0.3335020988202532,
+      "normal_pada_0_05": true,
+      "pasangan_dibuang": 3
+    },
+    "jumlah_selisih_negatif": 22,
+    "jumlah_selisih_nol": 1
+  },
+  "fcp": {
+    "asli": {
+      "n": 39,
+      "shapiro_W": 0.8125932564829903,
+      "shapiro_p": 1.544157183225559e-05,
+      "skewness": 2.057762143096851,
+      "normal_pada_0_05": false
+    },
+    "log_rasio": {
+      "n": 39,
+      "shapiro_W": 0.8358452054199782,
+      "shapiro_p": 5.043226824407828e-05,
+      "skewness": 1.8479878602651514,
+      "normal_pada_0_05": false
+    },
+    "yeo_johnson": {
+      "n": 39,
+      "shapiro_W": 0.9404504818401613,
+      "shapiro_p": 0.039385500052495664,
+      "skewness": -0.1444712930172821,
+      "normal_pada_0_05": false,
+      "lambda": 0.8899735011303203
+    },
+    "tanpa_ekstrem_3iqr": {
+      "n": 38,
+      "shapiro_W": 0.9660530136794753,
+      "shapiro_p": 0.29657715288751574,
+      "skewness": -0.5412801861978002,
+      "normal_pada_0_05": true,
+      "pasangan_dibuang": 1
+    },
+    "jumlah_selisih_negatif": 31,
+    "jumlah_selisih_nol": 0
+  },
+  "lcp": {
+    "asli": {
+      "n": 39,
+      "shapiro_W": 0.8485214548649819,
+      "shapiro_p": 9.975490170524858e-05,
+      "skewness": 0.45445992965362875,
+      "normal_pada_0_05": false
+    },
+    "log_rasio": {
+      "n": 39,
+      "shapiro_W": 0.8564873598142781,
+      "shapiro_p": 0.0001554007738500352,
+      "skewness": 0.284994254451958,
+      "normal_pada_0_05": false
+    },
+    "yeo_johnson": {
+      "n": 39,
+      "shapiro_W": 0.8687380483564469,
+      "shapiro_p": 0.0003146762925123941,
+      "skewness": -0.3425002356037931,
+      "normal_pada_0_05": false,
+      "lambda": 0.9635697158854929
+    },
+    "tanpa_ekstrem_3iqr": {
+      "n": 38,
+      "shapiro_W": 0.8434184753933966,
+      "shapiro_p": 9.145580353838142e-05,
+      "skewness": -1.3377477377418432,
+      "normal_pada_0_05": false,
+      "pasangan_dibuang": 1
+    },
+    "jumlah_selisih_negatif": 31,
+    "jumlah_selisih_nol": 0
+  }
+}
